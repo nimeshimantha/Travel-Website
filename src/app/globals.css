@@ -305,6 +305,40 @@ h4 {
   border-color: rgba(56, 189, 248, 0.45);
 }
 
+/* Desktop-only custom cursor handling (never hides cursor on touch or text inputs) */
+@media (hover: hover) and (pointer: fine) {
+  html.custom-cursor-active,
+  html.custom-cursor-active * {
+    cursor: none !important;
+  }
+  html.custom-cursor-active input,
+  html.custom-cursor-active textarea,
+  html.custom-cursor-active select,
+  html.custom-cursor-active [contenteditable="true"] {
+    cursor: text !important;
+  }
+}
+
+.custom-cursor-ring[data-mode="interactive"] {
+  background-color: rgba(14, 165, 233, 0.12);
+  border-color: rgba(2, 132, 199, 0.75);
+  box-shadow: 0 0 18px rgba(14, 165, 233, 0.25);
+}
+.custom-cursor-ring[data-mode="drag"],
+.custom-cursor-ring[data-mode="dragging"] {
+  background-color: rgba(14, 165, 233, 0.16);
+  border-color: rgba(2, 132, 199, 0.85);
+  box-shadow: 0 0 22px rgba(14, 165, 233, 0.3);
+  backdrop-filter: blur(4px);
+}
+.dark .custom-cursor-ring[data-mode="interactive"],
+.dark .custom-cursor-ring[data-mode="drag"],
+.dark .custom-cursor-ring[data-mode="dragging"] {
+  background-color: rgba(56, 189, 248, 0.15);
+  border-color: rgba(56, 189, 248, 0.75);
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.28);
+}
+
 /* Respect user motion preferences */
 @media (prefers-reduced-motion: reduce) {
   .reveal {

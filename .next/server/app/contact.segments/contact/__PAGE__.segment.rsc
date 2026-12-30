@@ -1,5 +1,5 @@
 2:"$Sreact.fragment"
-3:"/_next/static/chunks/2xa6f4m47-mpa.js"
+3:"/_next/static/chunks/32aqdl71g87c8.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
 a:I[47257,["$3"],"ClientPageRoot"]
@@ -16,7 +16,7 @@ f:I[97367,["$3"],"OutletBoundary"]
 8:X
 9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$La",null,{"Component":"$c","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@d","$@e"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/0voh1z_4qkbvk.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
 1:[["children",{"s":"contact","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sri Lanka Travels"}],["$","meta","1",{"name":"description","content":"Explore Sri Lanka’s destinations, wildlife, culture, beaches, and bespoke luxury holiday tours."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"LtHlR9q78hYiZAbaeaIAy"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sri Lanka Travels"}],["$","meta","1",{"name":"description","content":"Explore Sri Lanka’s destinations, wildlife, culture, beaches, and bespoke luxury holiday tours."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$8"}},"u":"$@18","b":"nsU1NO44bxvCUaHE62kmQ"}
 d:{}
 e:"$9:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 11:null

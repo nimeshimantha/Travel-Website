@@ -13,7 +13,7 @@ R.c("server/chunks/ssr/node_modules_react-icons_fa6_index_mjs_1fw9992iev32p._.js
 R.c("server/chunks/ssr/node_modules_react-icons_fi_index_mjs_0xbz616yhjy3n._.js")
 R.c("server/chunks/ssr/node_modules_react-icons_lib_1cr7q18ywl39o._.js")
 R.c("server/chunks/ssr/node_modules_200lyna_mm7-m._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__02n14ke12xd5v._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__01kk89kprbq3t._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_0gwchfmfj4u8k._.js")
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_forbidden_0symwr9mbf-fh.js")
 R.c("server/chunks/ssr/node_modules_next_dist_client_components_builtin_unauthorized_0l_sp0xky89qu.js")
