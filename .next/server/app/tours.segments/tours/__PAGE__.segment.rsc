@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/08-ulla7w4c4u.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+d:"ViewportBoundary"
+e:I[97367,["$3"],"$d"]
+f:"MetadataBoundary"
+10:I[97367,["$3"],"$f"]
+11:"$Sreact.suspense"
+:HL["/_next/static/media/sigirya.3xw84yd3wcgcj.jpg","image"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"container py-10 md:py-16","children":[["$","section",null,{"className":"container py-16","children":[["$","p",null,{"className":"text-center text-sm font-medium text-pink-600","children":"• Go where your passion takes you"}],["$","h1",null,{"className":"mt-2 text-center text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100","children":"Find your journey"}],["$","p",null,{"className":"text-center text-2xl font-serif text-slate-700 dark:text-slate-300","children":"Adventure Meets Luxury in Every Destination"}],["$","p",null,{"className":"mx-auto mt-8 max-w-5xl text-center text-lg leading-8 text-slate-700 dark:text-slate-300","children":"Exotic locations, wild adventures, romantic escapes, or off the beaten track: which path will you choose to explore our paradise isle? We offer you many to pick from. And, as there is much to see and do in Sri Lanka, tours to suit your specific interests and duration of stay can be tailor-made too."}]]}],["$","section",null,{"className":"perspective-stage grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center","children":[["$","div",null,{"className":"order-2 lg:order-1","children":["$","img",null,{"src":"/_next/static/media/sigirya.3xw84yd3wcgcj.jpg","alt":"Sigiriya rock with misty forest","className":"image-3d-frame w-full max-w-2xl mx-auto rounded-3xl object-cover"}]}],["$","div",null,{"className":"order-1 lg:order-2","children":[["$","h2",null,{"className":"text-3xl md:text-5xl font-bold tracking-tight leading-tight text-slate-900 dark:text-slate-100","children":["Magical Memories,",["$","br",null,{}],"Bespoke experiences"]}],["$","div",null,{"className":"mt-4 space-y-4 text-slate-600 dark:text-slate-300 text-base leading-7","children":[["$","p",null,{"children":"Set out on a journey where every moment is crafted with care. Our team believes travel should do more than tick sights off a list—it should leave stories you’ll tell long after you return. With an eye for detail, we design one-of-a-kind itineraries that reveal Sri Lanka’s vibrant culture, breathtaking landscapes, and hidden corners."}],["$","p",null,{"children":"By understanding your interests and pace, we create trips that feel personal and effortless—from golden beaches and ancient temples to rainforests and bustling markets. Bring your wanderlust; we’ll handle the rest and shape an experience that’s made just for you."}]]}],["$","div",null,{"className":"mt-7","children":["$","$La",null,{"href":"/plantrip","className":"btn-red rounded-full px-6 py-3 text-sm md:text-base","children":["PLAN YOUR TRIP TO SRI LANKA",["$","span",null,{"className":"ml-2","aria-hidden":"true","children":"→"}]]}]}]]}]]}],["$","div",null,{"className":"perspective-stage mt-14 md:mt-20 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center","children":[["$","div","Area",{"className":"card-3d rounded-2xl p-6","children":[["$","div",null,{"className":"text-3xl md:text-4xl font-bold text-slate-900 dark:text-slate-100","children":"65,610 km²"}],["$","div",null,{"className":"mt-1.5 text-sm md:text-base text-slate-500 dark:text-slate-400 font-medium","children":"Area"}]]}],["$","div","Provinces",{"className":"card-3d rounded-2xl p-6","children":[["$","div",null,{"className":"text-3xl md:text-4xl font-bold text-slate-900 dark:text-slate-100","children":"09"}],["$","div",null,{"className":"mt-1.5 text-sm md:text-base text-slate-500 dark:text-slate-400 font-medium","children":"Provinces"}]]}],["$","div","Places to visit",{"className":"card-3d rounded-2xl p-6","children":[["$","div",null,{"className":"text-3xl md:text-4xl font-bold text-slate-900 dark:text-slate-100","children":"1000+"}],["$","div",null,{"className":"mt-1.5 text-sm md:text-base text-slate-500 dark:text-slate-400 font-medium","children":"Places to visit"}]]}]]}]]}],null,"$Lb"]}],"p":"$@c","v":null,"s":"$8"}}]]
+1:[["children",{"s":"tours","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Le",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tours | Sri Lanka Travels"}],["$","meta","1",{"name":"description","content":"Explore Sri Lanka’s destinations, wildlife, culture, beaches, and bespoke holiday tours."}]]}]}],null]}],null]}],"p":"$@12","v":null,"s":"$8"}},"u":"$@13","b":"FG193T4usELapQ99Wj6fo"}
+14:I[97367,["$3"],"OutletBoundary"]
+b:["$","$L14",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]
+13:true
+8:300
+15:null
+8:C
+6:"$undefined"
+12:"$undefined"
+c:"$undefined"

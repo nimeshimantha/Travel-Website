@@ -1,0 +1,7 @@
+{
+  "/contact/page": "app/contact/page.js",
+  "/destinations/page": "app/destinations/page.js",
+  "/experiences/page": "app/experiences/page.js",
+  "/page": "app/page.js",
+  "/tours/page": "app/tours/page.js"
+}

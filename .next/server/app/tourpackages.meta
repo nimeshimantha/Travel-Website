@@ -1,0 +1,34 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/tourpackages/layout,_N_T_/tourpackages/page,_N_T_/tourpackages"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_index",
+    "/tourpackages/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 0,
+    "slots": {
+      "children": {
+        "hints": 64,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/1fbbe0b4e9f19dcb2025e25bf608263382467997c545957aa9c4f19cf04b6ab8/$/tourpackages",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/tourpackages/page"
+    },
+    "isFallback": false
+  }
+}
