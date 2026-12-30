@@ -3,6 +3,8 @@ import adventureImg from '../assets/packages/adventure.jpg'
 import beachImg from '../assets/packages/beach.jpg'
 import cultureImg from '../assets/packages/culture.jpg'
 
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
+
 const packages = [
   { title: 'Sri Lanka 14 Days Wellness and Ayurveda Tour Itinerary', img: ayurvedaImg },
   { title: '14 Days Sri Lanka Adventure and Nature Tour', img: adventureImg },
@@ -25,7 +27,7 @@ export default function TourPackagesSection() {
           <article key={p.title} className="card-3d group overflow-hidden rounded-2xl">
             <div className="aspect-[4/3] overflow-hidden">
               <img
-                src={p.img}
+                src={imgSrc(p.img)}
                 alt={p.title}
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
               />

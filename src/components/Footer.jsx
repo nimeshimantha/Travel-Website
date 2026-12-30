@@ -1,10 +1,12 @@
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa'
 import { FaXTwitter } from 'react-icons/fa6'
 import sigiriyaThumb from '../assets/footerimg/sigirya rock.png'
 import yalaThumb from '../assets/footerimg/yala.jpg'
 import hikkaduwaThumb from '../assets/footerimg/hikkaduwa.jpg'
 import wildlifeThumb from '../assets/footerimg/wildlifesl.jpg'
+
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 function SocialIcon({ label, href, children }) {
   return (
@@ -28,7 +30,7 @@ export default function Footer() {
             Plan Your <span className="italic">Sri Lanka Holiday Tour</span> With Us
           </h3>
           <Link
-            to="/tuorpackages"
+            href="/tourpackages"
             className="inline-flex items-center rounded-xl bg-white text-sky-700 font-semibold px-5 py-2.5 shadow-[0_12px_24px_-10px_rgba(15,23,42,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-slate-50 active:translate-y-0"
           >
             Find Tour Packages
@@ -44,7 +46,7 @@ export default function Footer() {
             <h4 className="text-lg font-semibold">Sri Lanka Travel</h4>
             <p className="mt-4 text-sm text-slate-400 max-w-xs leading-relaxed">
               Sri Lanka tourism offers a vibrant mix of culture, nature, and adventure. As a travel agent, we provide
-              tailored itineraries, ensuring you experience the island's best.
+              tailored itineraries, ensuring you experience the island&apos;s best.
             </p>
             <div className="mt-6 grid grid-cols-2 gap-3">
               {[
@@ -53,10 +55,10 @@ export default function Footer() {
                 { src: hikkaduwaThumb, alt: 'Hikkaduwa Beach' },
                 { src: wildlifeThumb, alt: 'Sri Lanka Wildlife' },
               ].map((img) => (
-                <Link key={img.alt} to="/destinations" className="group overflow-hidden rounded-lg shadow-md">
+                <Link key={img.alt} href="/destinations" className="group overflow-hidden rounded-lg shadow-md">
                   <img
                     className="h-20 w-full object-cover transition-transform duration-300 group-hover:scale-110"
-                    src={img.src}
+                    src={imgSrc(img.src)}
                     alt={img.alt}
                   />
                 </Link>
@@ -69,8 +71,8 @@ export default function Footer() {
             <div>
               <h4 className="text-lg font-semibold">Sri Lanka Travel</h4>
               <ul className="mt-4 space-y-2 text-sm text-slate-400">
-                <li><Link className="hover:text-sky-300 transition" to="/">Home</Link></li>
-                <li><Link className="hover:text-sky-300 transition" to="/about">About Us</Link></li>
+                <li><Link className="hover:text-sky-300 transition" href="/">Home</Link></li>
+                <li><Link className="hover:text-sky-300 transition" href="/#about">About Us</Link></li>
                 <li><a className="hover:text-sky-300 transition" href="#">Privacy</a></li>
                 <li><a className="hover:text-sky-300 transition" href="#">Disclaimer</a></li>
                 <li><a className="hover:text-sky-300 transition" href="#">Copyright</a></li>
@@ -89,7 +91,7 @@ export default function Footer() {
                 <li><a className="hover:text-sky-300 transition" href="#">Visa</a></li>
                 <li><a className="hover:text-sky-300 transition" href="#">Photos</a></li>
                 <li><a className="hover:text-sky-300 transition" href="#">Advertising</a></li>
-                <li><Link className="hover:text-sky-300 transition" to="/contact">Contact Us</Link></li>
+                <li><Link className="hover:text-sky-300 transition" href="/contact">Contact Us</Link></li>
               </ul>
             </div>
           </div>

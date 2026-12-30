@@ -7,6 +7,8 @@ import hikingImg from '../assets/activities/Hiking.jpg'
 import balloonImg from '../assets/activities/Hot_Air_Balloon.jpg'
 import safariImg from '../assets/activities/safari-in-Sri-Lanka.jpg'
 
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
+
 const activities = [
   { title: 'Bird Watching Sri Lanka', img: birdImg },
   { title: 'Kandy to Ella Train', img: trainImg },
@@ -34,7 +36,7 @@ export default function ActivitiesSection() {
           <article key={a.title} className="card-3d group overflow-hidden rounded-2xl">
             <div className="aspect-[4/3] overflow-hidden">
               <img
-                src={a.img}
+                src={imgSrc(a.img)}
                 alt={a.title}
                 className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
               />

@@ -1,11 +1,15 @@
+'use client'
+
 import { useState, useCallback } from 'react'
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import groupImg from '../assets/Intro/Group.webp'
 import hotelImg from '../assets/Intro/Hotel.jpeg'
 import authenticImg from '../assets/Intro/Authentic.png'
 import adventureImg from '../assets/Intro/Adventure.jpg'
 import luxuryImg from '../assets/Intro/Luxery1.jpg'
 import sketchMapImg from '../assets/Travel Sketch Map.jpg'
+
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 const journeys = [
   {
@@ -156,7 +160,7 @@ export default function IntroSection() {
                       }`}
                     >
                       <img
-                        src={j.img}
+                        src={imgSrc(j.img)}
                         alt={`${j.title} ${j.subtitle}`}
                         className="h-full w-full aspect-square rounded-full object-cover"
                       />
@@ -243,7 +247,7 @@ export default function IntroSection() {
       <div className="mt-14">
         <h2 className="section-title text-slate-900 dark:text-slate-100">Sri Lanka Travel and Tourism</h2>
         <p className="mt-4 max-w-4xl text-lg leading-8 text-slate-700 dark:text-slate-300">
-          <Link to="/destinations" className="text-sky-700 dark:text-sky-400 font-semibold hover:underline">
+          <Link href="/destinations" className="text-sky-700 dark:text-sky-400 font-semibold hover:underline">
             Sri Lanka Travel and Tourism
           </Link>{' '}
           offers diverse experiences, from exploring ancient ruins and lush tea plantations to enjoying
@@ -267,7 +271,7 @@ export default function IntroSection() {
       <div className="mt-16 grid gap-10 md:grid-cols-2 md:items-center">
         <div className="flex justify-center">
           <img
-            src={sketchMapImg}
+            src={imgSrc(sketchMapImg)}
             alt="Travel sketch map of Sri Lanka"
             className="image-3d-frame max-w-md w-full rounded-2xl bg-white p-2 dark:bg-slate-900"
           />
@@ -284,10 +288,10 @@ export default function IntroSection() {
           </p>
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 max-w-xl">
-            <Link className="btn-blue" to="/tours">Find a Hotel</Link>
-            <Link className="btn-amber" to="/tourpackages">Tour Package</Link>
-            <Link className="btn-red" to="/plantrip">Car &amp; Driver</Link>
-            <Link className="btn-blue" to="/contact">Get a Quote</Link>
+            <Link className="btn-blue" href="/tours">Find a Hotel</Link>
+            <Link className="btn-amber" href="/tourpackages">Tour Package</Link>
+            <Link className="btn-red" href="/plantrip">Car &amp; Driver</Link>
+            <Link className="btn-blue" href="/contact">Get a Quote</Link>
           </div>
         </div>
       </div>

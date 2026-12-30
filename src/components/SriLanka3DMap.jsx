@@ -1,5 +1,7 @@
+'use client'
+
 import { useEffect, useRef, useState, useCallback, useMemo } from 'react'
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import * as THREE from 'three'
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js'
 import {
@@ -59,6 +61,8 @@ const ROUTE_CONNECTIONS = [
   ['sigiriya', 'anuradhapura'],
   ['anuradhapura', 'jaffna'],
 ]
+
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 function latLngToXZ(lat, lng) {
   const x = (lng - SRI_LANKA_BOUNDS.centerLng) * WORLD_SCALE_X
@@ -915,7 +919,7 @@ export default function SriLanka3DMap() {
                 }}
               >
                 <img
-                  src={place.image}
+                  src={imgSrc(place.image)}
                   alt={place.name}
                   className="h-full w-full object-cover"
                   draggable={false}
@@ -949,7 +953,7 @@ export default function SriLanka3DMap() {
         >
           <div className="relative h-36 w-full overflow-hidden bg-slate-900">
             <img
-              src={activeCard.place.image}
+              src={imgSrc(activeCard.place.image)}
               alt={activeCard.place.name}
               className="h-full w-full object-cover"
             />
@@ -1007,7 +1011,7 @@ export default function SriLanka3DMap() {
                 Explore <span aria-hidden="true">→</span>
               </button>
               <Link
-                to={activeCard.place.route}
+                href={activeCard.place.route}
                 className="text-[11px] font-medium text-sky-300 transition hover:text-sky-200"
               >
                 All Places
@@ -1027,7 +1031,7 @@ export default function SriLanka3DMap() {
         >
           <div className="relative h-48 shrink-0 overflow-hidden bg-slate-900">
             <img
-              src={detailPlace.image}
+              src={imgSrc(detailPlace.image)}
               alt={detailPlace.name}
               className="h-full w-full object-cover"
             />
@@ -1099,7 +1103,7 @@ export default function SriLanka3DMap() {
 
           <div className="flex items-center gap-2 border-t border-white/10 bg-slate-950/70 p-4">
             <Link
-              to={detailPlace.route}
+              href={detailPlace.route}
               className="btn-blue flex-1 rounded-xl py-2.5 text-center text-xs font-semibold"
             >
               Explore Destinations →

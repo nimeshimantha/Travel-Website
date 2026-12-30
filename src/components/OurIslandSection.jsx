@@ -5,7 +5,9 @@ import historyImg from '../assets/ourland/history.jpg'
 import sigiriyaImg from '../assets/ourland/sigirya.jpg'
 import foodImg from '../assets/ourland/sl-food.webp'
 import mapImg from '../assets/large-detailed-tourist-map-of-sri-lanka.jpg'
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
+
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 const leftCategories = [
   { title: 'Popular Beaches', img: beachesImg },
@@ -22,14 +24,14 @@ const rightCategories = [
 function Chip({ img, title, align = 'left' }) {
   return (
     <Link
-      to="/experiences"
+      href="/experiences"
       className={`card-3d group relative flex items-center gap-5 rounded-[2rem] bg-white/90 p-4 backdrop-blur dark:bg-slate-900/90 ${
         align === 'right' ? 'flex-row-reverse text-right' : ''
       }`}
     >
       <span className="relative inline-grid shrink-0 place-items-center">
         <img
-          src={img}
+          src={imgSrc(img)}
           alt={title}
           className="h-24 w-24 rounded-full object-cover transition-transform duration-500 group-hover:scale-105"
         />
@@ -49,7 +51,7 @@ export default function OurIslandSection() {
       <h2 className="mt-2 text-center text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100">Our Island</h2>
       <p className="text-center text-2xl font-serif text-slate-700 dark:text-slate-300">Sri Lanka</p>
       <p className="mt-4 text-center font-semibold">
-        <Link to="/experiences" className="text-sky-700 dark:text-sky-400 hover:underline">
+        <Link href="/experiences" className="text-sky-700 dark:text-sky-400 hover:underline">
           View All Experiences ▸
         </Link>
       </p>
@@ -63,7 +65,7 @@ export default function OurIslandSection() {
 
         <div className="flex justify-center">
           <img
-            src={mapImg}
+            src={imgSrc(mapImg)}
             alt="Sri Lanka detailed tourist map"
             className="image-3d-frame max-w-md w-full rounded-2xl bg-white p-2 dark:bg-slate-900"
           />

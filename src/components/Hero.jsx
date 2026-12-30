@@ -1,5 +1,14 @@
-import { Link } from 'react-router-dom'
-import SriLanka3DMap from './SriLanka3DMap'
+'use client'
+
+import Link from 'next/link'
+import dynamic from 'next/dynamic'
+
+const SriLanka3DMap = dynamic(() => import('./SriLanka3DMap'), {
+  ssr: false,
+  loading: () => (
+    <div className="absolute inset-0 h-full w-full bg-gradient-to-br from-sky-900 via-sky-700 to-cyan-800" />
+  ),
+})
 
 export default function Hero() {
   return (
@@ -14,8 +23,8 @@ export default function Hero() {
             Your Home, Your Journey, Your Hospitality Haven
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <Link to="/destinations" className="btn-blue">See destinations</Link>
-            <Link to="/tours" className="btn-secondary">View tours</Link>
+            <Link href="/destinations" className="btn-blue">See destinations</Link>
+            <Link href="/tours" className="btn-secondary">View tours</Link>
           </div>
         </div>
       </div>

@@ -1,5 +1,9 @@
+'use client'
+
 import { useState, useMemo } from 'react'
 import { SRI_LANKA_PLACES } from '../data/sriLankaPlaces'
+
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 function Dot({ color = '#ec4899' }) {
   return (
@@ -15,7 +19,7 @@ function Card({ item, onSelect }) {
     <article className="card-3d group flex flex-col overflow-hidden rounded-2xl">
       <div className="relative aspect-[16/10] w-full overflow-hidden">
         <img
-          src={item.image}
+          src={imgSrc(item.image)}
           alt={item.name}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
         />
@@ -102,7 +106,7 @@ export default function DestinationsGrid() {
           >
             <div className="relative h-56 w-full overflow-hidden">
               <img
-                src={activePlace.image}
+                src={imgSrc(activePlace.image)}
                 alt={activePlace.name}
                 className="h-full w-full object-cover"
               />

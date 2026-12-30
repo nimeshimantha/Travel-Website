@@ -1,6 +1,8 @@
-import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import provincesMapImg from '../assets/sri-lanka-provinces-and-capital-map.jpg'
 import kandyImg from '../assets/471485-Kandy-Sri-Lanka.webp'
+
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 function Marker({ x, y, n = 1, highlight = false }) {
   return (
@@ -34,7 +36,7 @@ export default function ThingsToDoSection() {
 
         <div className="image-3d-frame relative mx-auto w-full max-w-lg rounded-2xl bg-white p-2 dark:bg-slate-900">
           <img
-            src={provincesMapImg}
+            src={imgSrc(provincesMapImg)}
             alt="Sri Lanka provinces map"
             className="w-full rounded-xl"
           />
@@ -54,7 +56,7 @@ export default function ThingsToDoSection() {
         <article className="card-3d group overflow-hidden rounded-2xl">
           <div className="overflow-hidden">
             <img
-              src={kandyImg}
+              src={imgSrc(kandyImg)}
               alt="Dalada Maligawa"
               className="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-105"
             />
@@ -68,7 +70,7 @@ export default function ThingsToDoSection() {
               Located in Kandy, Sri Lanka, it is the highly revered Buddhist temple that houses the sacred tooth relic of Lord Buddha.
             </p>
             <Link
-              to="/destinations"
+              href="/destinations"
               aria-label="Explore destinations"
               className="mt-4 inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-800 shadow-sm transition hover:bg-sky-500 hover:border-sky-500 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-sky-500"
             >

@@ -1,5 +1,7 @@
 import circleImg from '../assets/Travel and Tuorism.jpg'
 
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
+
 function Step({ num, title, text }) {
   return (
     <div className="card-3d-subtle flex gap-4 rounded-2xl bg-white p-5 dark:bg-slate-900 dark:border dark:border-slate-800">
@@ -42,7 +44,7 @@ export default function HowItWorksSection() {
       <div className="perspective-stage mt-10 grid gap-10 md:grid-cols-2 md:items-center">
         <div className="relative mx-auto max-w-xl">
           <img
-            src={circleImg}
+            src={imgSrc(circleImg)}
             alt="Sri Lanka scenery"
             className="image-3d-frame w-full rounded-3xl object-cover"
           />

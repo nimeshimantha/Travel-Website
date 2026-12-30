@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/destinations/page": "app/destinations/page.js",
+  "/experiences/page": "app/experiences/page.js",
+  "/page": "app/page.js",
+  "/plantrip/page": "app/plantrip/page.js",
+  "/tourpackages/page": "app/tourpackages/page.js",
+  "/tours/page": "app/tours/page.js"
+}

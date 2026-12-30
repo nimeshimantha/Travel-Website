@@ -1,0 +1,3 @@
+module.exports=[82295,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsxs)("section",{className:"container py-16",children:[(0,b.jsx)("p",{className:"text-center text-sm text-pink-600",children:"• Ultimate Travel Planner"}),(0,b.jsx)("h1",{className:"mt-2 text-center text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100",children:"Plan Your Trip to Sri Lanka"}),(0,b.jsx)("p",{className:"text-center text-2xl font-serif text-slate-700 dark:text-slate-300",children:"Personalized tours with the best local destination experts"})]})},"metadata",0,{title:"Plan Your Trip | Sri Lanka Travels"}])},71096,function(a){a.n(a.i(82295))}];
+
+//# sourceMappingURL=src_app_plantrip_page_jsx_1fnixyezijju0._.js.map

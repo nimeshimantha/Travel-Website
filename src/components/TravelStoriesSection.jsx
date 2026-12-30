@@ -4,6 +4,8 @@ import historyStoryImg from '../assets/travelstories/historyStory.jpg'
 import mountainStoryImg from '../assets/travelstories/mountainstory.jpg'
 import safariStoryImg from '../assets/travelstories/safaristory.jpg'
 
+const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
+
 const stories = [
   {
     title: 'Beach Holidays',
@@ -50,7 +52,7 @@ function Card({ item, compact }) {
     <article className="card-3d group flex h-full flex-col overflow-hidden rounded-2xl">
       <div className={`overflow-hidden w-full ${compact ? 'h-44 md:h-48 lg:h-52' : 'h-64 md:h-96 lg:h-[480px]'}`}>
         <img
-          src={item.img}
+          src={imgSrc(item.img)}
           alt={item.title}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
         />

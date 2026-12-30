@@ -1,6 +1,10 @@
+'use client'
+
 import { useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { FiSun, FiMoon } from 'react-icons/fi'
+import { useTheme } from './ThemeProvider'
 import logo from '../assets/logo.png'
 
 const navItems = [
@@ -11,16 +15,19 @@ const navItems = [
   { to: '/contact', label: 'CONTACT US' },
 ]
 
-export default function Navbar({ theme = 'light', toggleTheme }) {
+export default function Navbar() {
   const [open, setOpen] = useState(false)
+  const pathname = usePathname()
+  const { theme, toggleTheme } = useTheme()
   const isDark = theme === 'dark'
+  const logoSrc = typeof logo === 'string' ? logo : logo.src
 
   return (
     <header className="glass-3d fixed inset-x-0 top-0 z-50 text-slate-900 transition-colors duration-300 dark:text-slate-100">
       <nav className="container flex items-center justify-between py-3.5">
-        <Link to="/" className="group flex items-center gap-2.5 font-semibold tracking-wide">
+        <Link href="/" className="group flex items-center gap-2.5 font-semibold tracking-wide">
           <img
-            src={logo}
+            src={logoSrc}
             alt="Logo"
             className="h-9 w-9 object-contain transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3"
           />
@@ -39,6 +46,7 @@ export default function Navbar({ theme = 'light', toggleTheme }) {
             {isDark ? <FiSun className="h-4 w-4" /> : <FiMoon className="h-4 w-4" />}
           </button>
           <button
+            type="button"
             className="inline-flex items-center justify-center rounded-lg p-2 hover:bg-black/5 dark:hover:bg-white/10 transition"
             aria-label="Toggle menu"
             onClick={() => setOpen((v) => !v)}
@@ -51,23 +59,24 @@ export default function Navbar({ theme = 'light', toggleTheme }) {
 
         {/* Desktop Nav + Dark Mode Toggle right next to CONTACT US */}
         <ul className="hidden md:flex items-center gap-7 text-sm font-medium">
-          {navItems.map((item) => (
-            <li key={item.to}>
-              <NavLink
-                to={item.to}
-                className={({ isActive }) =>
-                  `relative py-1 transition-all duration-200 hover:text-sky-600 dark:hover:text-sky-400 ${
+          {navItems.map((item) => {
+            const isActive = item.to === '/' ? pathname === '/' : pathname?.startsWith(item.to)
+            return (
+              <li key={item.to}>
+                <Link
+                  href={item.to}
+                  className={`relative py-1 transition-all duration-200 hover:text-sky-600 dark:hover:text-sky-400 ${
                     isActive
                       ? 'text-sky-600 dark:text-sky-400 font-semibold after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:rounded-full after:bg-sky-500'
                       : 'text-slate-700 dark:text-slate-200'
-                  }`
-                }
-                onClick={() => setOpen(false)}
-              >
-                {item.label}
-              </NavLink>
-            </li>
-          ))}
+                  }`}
+                  onClick={() => setOpen(false)}
+                >
+                  {item.label}
+                </Link>
+              </li>
+            )
+          })}
           <li>
             <button
               type="button"
@@ -85,23 +94,24 @@ export default function Navbar({ theme = 'light', toggleTheme }) {
       {open && (
         <div className="md:hidden border-t border-slate-200/70 bg-white/95 backdrop-blur-lg shadow-lg dark:border-slate-800 dark:bg-slate-900/95">
           <ul className="container py-4 space-y-2">
-            {navItems.map((item) => (
-              <li key={item.to}>
-                <NavLink
-                  to={item.to}
-                  className={({ isActive }) =>
-                    `block rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600 dark:hover:bg-slate-800 dark:hover:text-sky-400 ${
+            {navItems.map((item) => {
+              const isActive = item.to === '/' ? pathname === '/' : pathname?.startsWith(item.to)
+              return (
+                <li key={item.to}>
+                  <Link
+                    href={item.to}
+                    className={`block rounded-lg px-3 py-2 text-sm font-medium transition hover:bg-sky-50 hover:text-sky-600 dark:hover:bg-slate-800 dark:hover:text-sky-400 ${
                       isActive
                         ? 'bg-sky-50 text-sky-600 dark:bg-slate-800 dark:text-sky-400'
                         : 'text-slate-800 dark:text-slate-200'
-                    }`
-                  }
-                  onClick={() => setOpen(false)}
-                >
-                  {item.label}
-                </NavLink>
-              </li>
-            ))}
+                    }`}
+                    onClick={() => setOpen(false)}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              )
+            })}
           </ul>
         </div>
       )}
