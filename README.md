@@ -2,7 +2,7 @@
 
 # 🌴 Sri Lanka Travels
 
-**Where Dreams Take Flight** — A modern, interactive travel and tourism web application built with **Next.js (App Router)**, **React 19**, **Tailwind CSS v4**, and **Three.js**.
+**Where Dreams Take Flight** — A luxury editorial travel experience showcasing Sri Lanka’s heritage, wildlife, highlands, and golden coasts with an interactive **3D Sri Lanka Map**, built on **Next.js (App Router)**, **React 19**, **Tailwind CSS v4**, and **Three.js**.
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Travel--Website-181717?style=for-the-badge&logo=github)](https://github.com/nimeshimantha/Travel-Website)
 [![GitHub Stars](https://img.shields.io/github/stars/nimeshimantha/Travel-Website?style=for-the-badge&logo=github&color=0ea5e9)](https://github.com/nimeshimantha/Travel-Website/stargazers)
@@ -28,36 +28,47 @@
 
 ## ✨ Key Features
 
-- **Interactive 3D Sri Lanka Map (Hero Section)**
-  - Clean, upright extruded 3D Sri Lanka map rendered with **Three.js** inside a client-only dynamically loaded component (`ssr: false`).
-  - Subtle **regional South Asia / Indian Ocean backdrop** featuring Southern India, Maldives, Bay of Bengal, Arabian Sea, Andaman Islands, and latitude/longitude graticule lines.
-  - **Circular photo-thumbnail destination markers** projected directly onto the island surface using bundled local assets (`15 Highlights` view by default with a one-click toggle to show **all 45 destinations**).
-  - Full **360° drag-to-rotate & scroll zoom** (`OrbitControls` with damping), drag-safe marker clicks, and **gentle ambient idle float + slow auto-orbit** that pauses smoothly during interaction and respects `prefers-reduced-motion`.
-  - Anchored right-side glassmorphic **Destination Preview Card** with photo banner, category & province badges, best time to visit, coordinates, and an **`Explore →`** button opening a detailed destination drawer.
+- **Interactive 3D Sri Lanka Map (`Hero`)**
+  - Clean upright flat extruded Sri Lanka silhouette rendered client-side with **Three.js** (`ssr: false` via `next/dynamic`).
+  - Subtle **regional South Asia / Indian Ocean backdrop** showing Southern India, Maldives, Bay of Bengal, Arabian Sea, Andaman Islands, and latitude/longitude graticule lines.
+  - **Circular photo-thumbnail destination markers** projected at 60fps directly onto the island surface (`15 Highlights` view by default with a one-click toggle to reveal **all 45 destinations**).
+  - Full **360° drag-to-rotate & scroll zoom** (`OrbitControls` with damping), drag-safe marker clicks, and **gentle ambient idle float + slow auto-orbit** that pauses smoothly on drag/hover/selection and respects `prefers-reduced-motion`.
+  - Anchored right-side glassmorphic **Destination Preview Card** showing photo banner, category & province badges, best time to visit, coordinates, and **`Explore →`** detail drawer.
 
 - **Automatic Local Time-of-Day Atmosphere**
-  - Detects the user's local system hour (`Morning`, `Afternoon`, `Evening`, `Night`) and re-checks every 60 seconds.
-  - Smoothly transitions sky shader gradients, directional sunlight/moonlight, fog, ocean colors, regional map tinting, stars, and marker glow.
-  - Includes a subtle bottom-right **`Live`** badge with an interactive preview switcher to test all four lighting moods.
+  - Detects the user's local hour (`Morning`, `Afternoon`, `Evening`, `Night`) and re-checks every 60 seconds.
+  - Smoothly transitions sky shader gradients, directional sunlight/moonlight, fog, ocean colors, regional map tint, stars, and marker glow — with an interactive bottom-right **`Live`** preview toggle.
 
-- **“What’s Your Journey?” Cyclic 3D Carousel**
-  - True infinite/cyclic 5-card 3D fan carousel that rotates smoothly on both desktop and mobile.
-  - Features perfectly centered circular unclipped imagery, balanced vertical spacing, crisp `<` / `>` glassmorphic arrow buttons, pagination dots, click-to-center cards, and **keyboard Left/Right arrow navigation**.
+- **Modern Luxury Editorial UI**
+  - Refined `next/font/google` pairing (**`Plus Jakarta Sans`** headings, **`Playfair Display`** serif accents, **`Inter`** body).
+  - Floating frosted-glass navbar, bento-style full-bleed activity cards, floating duration pills on tour packages, full-bleed editorial story grid, vertical timeline planning stepper, overlapping gradient Footer CTA card, and scroll-triggered `<Reveal />` fade-up micro-interactions.
+  - Unified **sky-blue brand palette** across sections (`IntroSection`, `OurIslandSection`, `AboutUsSection`, etc.).
 
-- **Comprehensive Sri Lanka Destinations Dataset**
-  - **45 real travel destinations** spanning **all 9 provinces** of Sri Lanka (`src/data/sriLankaPlaces.js`) with WGS84 coordinates, categories, regions, descriptions, best times to visit, top highlights, and ES-imported photos.
-  - Interactive province filter pills and rich detail modal on the `/destinations` page.
-
-- **Site-Wide Light / Dark Mode**
+- **Site-Wide Light / Dark Mode System**
   - Powered by **Tailwind CSS v4** class-based dark mode (`@custom-variant dark (&:where(.dark, .dark *));`) with smooth color transitions.
-  - Accessible Sun/Moon toggle placed immediately next to **`CONTACT US`** in the navbar (and accessible on mobile), persisted via `localStorage`.
+  - Accessible Sun/Moon toggle next to **`CONTACT US`** in the navbar (and beside the mobile menu button), persisted via `localStorage`.
+  - Crisp, verified contrast across all cards and sections in both themes — including the **Wanderlust Gold Award 2024 ("Love Sri Lanka")** card.
 
-- **Cohesive 3D UI Polish & Smooth Navigation**
-  - Consistent 3D elevation, subtle hover tilt/lift (`.card-3d`, `.image-3d-frame`, `.glass-3d`, `.arrow-btn-3d`), and press-feedback buttons across all sections and pages.
+- **Custom Luxury Cursor (`CustomCursor`)**
+  - Desktop-only two-part trailing sky-blue cursor (crisp inner dot + `lerp` inertia outer ring).
+  - Context-aware hover states: expands over links/buttons/cards, switches to a frosted **`DRAG`** ring over the 3D map canvas, and fades out gracefully inside form inputs/textareas/selects so native I-beam cursors remain clear.
+  - Automatically disabled on touch/coarse-pointer devices and when `prefers-reduced-motion: reduce` is enabled.
+
+- **“What’s Your Journey?” Cyclic 3D Carousel (`IntroSection`)**
+  - Full unclipped circular journey images, sky-blue eyebrow & active dashed ring, centered `<` / `>` arrow buttons aligned to the image centers, pagination dots, and keyboard Left/Right navigation.
+  - Responsive card density: **1 prominent card** on mobile, **3 cleanly spaced cards** on tablet, and the **full 5-card centered fan** on desktop.
+
+- **Fully Responsive Across Mobile, Tablet & Desktop**
+  - Mobile/tablet Hero stacks cleanly vertically: **Headline & Subtitle → Interactive 3D Sri Lanka Map → `See destinations` & `View tours` buttons below the map** (zero overlap).
+  - Tablet-tuned carousel spread (`218px`), responsive `lg:` navbar breakpoint with glassmorphic mobile drawer (`min-h-[44px]` touch targets), `16px` mobile inputs to avoid iOS zoom, and zero horizontal overflow.
+
+- **Smooth UX, Data & Contact Form**
   - **Automatic Scroll-to-Top** on every route navigation and browser refresh (`window.history.scrollRestoration = 'manual'`).
+  - **45 real Sri Lankan travel destinations** across all 9 provinces (`src/data/sriLankaPlaces.js`) with interactive province filtering and detail modals.
+  - **Web3Forms Inquiry Form** inside a sleek split-card layout with a **195-country** dropdown (`src/data/countries.js`).
 
-- **Working Contact Inquiry Form**
-  - Integrated with **Web3Forms API** (`NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`) and a searchable **195-country** dropdown (`src/data/countries.js`).
+- **Multi-Agent Workflow (`.agent/`)**
+  - Includes `.agent/rules/project-rules.md` and specialized sub-agent guides (`planner`, `frontend`, `backend`, `map-3d`, `qa`, `security`) tailored to this Next.js 16 + Three.js + Tailwind v4 stack for fast, safe, consistent future development.
 
 ---
 
@@ -65,13 +76,13 @@
 
 | Route | Purpose | Key Highlights |
 | :--- | :--- | :--- |
-| `/` | **Home** | 3D Sri Lanka Map Hero, Wanderlust Awards highlight, cyclic 3D journey carousel, activities, 14-day packages, travel stories, Our Island map, planning steps, Things To Do map, and Why Travel section |
-| `/destinations` | **Destinations** | Interactive filterable grid of **45 destinations across all 9 provinces** with detail modal |
-| `/experiences` | **Experiences** | Curated destination & experience cards with pagination controls and package link |
-| `/tours` | **Tours** | Bespoke tour overview, Sigiriya split showcase, CTA to Plan Trip, and island stats |
-| `/tourpackages` | **Tour Packages** | Featured tour package cards (*Classic Mini Tour*, *Best of Sri Lanka*, *Scenic Sri Lanka*, *Ultimate Sri Lanka*) — legacy `/tuorpackages` & `/tuorpackage` paths redirect here automatically |
+| `/` | **Home** | 3D Sri Lanka Map Hero, Wanderlust Gold Award 2024 split card, cyclic 3D journey carousel, bento activities grid, 14-day packages, travel stories, Our Island map, vertical timeline stepper, Things To Do map, and Why Travel icon cards |
+| `/destinations` | **Destinations** | Filterable grid of **45 real destinations across all 9 provinces** with detail modal |
+| `/experiences` | **Experiences** | Full-bleed curated experience cards with category pills, hover arrows, and pagination |
+| `/tours` | **Tours** | Bespoke tour showcase, Sigiriya split feature, CTA to Plan Trip, and island stat cards |
+| `/tourpackages` | **Tour Packages** | Featured packages (*Classic Mini Tour*, *Best of Sri Lanka*, *Scenic Sri Lanka*, *Ultimate Sri Lanka*) with duration pills — legacy `/tuorpackages` & `/tuorpackage` paths redirect here automatically |
 | `/plantrip` | **Plan Your Trip** | Personalized travel planner landing page |
-| `/contact` | **Contact Us** | Web3Forms-powered inquiry form with name, email, 195-country select, and message |
+| `/contact` | **Contact Us** | Split-card concierge panel + Web3Forms inquiry form with 195-country select |
 
 ---
 
@@ -79,8 +90,18 @@
 
 ```text
 Travel-Website/
-├── next.config.mjs               # Next.js config (unoptimized images & legacy route redirects)
-├── postcss.config.mjs            # Tailwind CSS v4 PostCSS plugin configuration
+├── .agent/                       # Multi-agent rules & specialized sub-agent definitions
+│   ├── rules/
+│   │   └── project-rules.md      # Global architecture, conventions & protected features
+│   └── agents/
+│       ├── planner.md            # Feature planning & task coordination
+│       ├── frontend.md           # UI, Tailwind v4, Light/Dark mode & responsiveness
+│       ├── backend.md            # Web3Forms, data schemas & future API routes
+│       ├── map-3d.md             # Three.js 3D Sri Lanka map & atmosphere invariants
+│       ├── qa.md                 # Build, regression, theme & accessibility checks
+│       └── security.md           # Env/secrets hygiene, validation & dependency safety
+├── next.config.mjs               # Next.js config (unoptimized images & legacy redirects)
+├── postcss.config.mjs            # Tailwind CSS v4 PostCSS plugin
 ├── eslint.config.js              # ESLint flat config
 ├── package.json                  # Dependencies & Next.js scripts
 ├── .env.local.example            # Example environment variables for Web3Forms
@@ -88,8 +109,8 @@ Travel-Website/
 │   └── hero.jpg                  # Static public asset
 └── src/
     ├── app/                      # Next.js App Router
-    │   ├── globals.css           # Tailwind v4 import, @custom-variant dark, & 3D utilities
-    │   ├── layout.jsx            # Root layout (metadata, ThemeProvider, ScrollToTop, Navbar, Footer)
+    │   ├── globals.css           # Tailwind v4, @custom-variant dark, tokens, 3D & cursor styles
+    │   ├── layout.jsx            # Root layout (Google Fonts, ThemeProvider, CustomCursor, ScrollToTop)
     │   ├── page.jsx              # Home page
     │   ├── destinations/page.jsx
     │   ├── experiences/page.jsx
@@ -97,11 +118,13 @@ Travel-Website/
     │   ├── tourpackages/page.jsx
     │   ├── plantrip/page.jsx
     │   └── contact/page.jsx
-    ├── components/               # Reusable UI & section components
+    ├── components/               # Reusable UI, sections & client providers
     │   ├── Hero.jsx
     │   ├── SriLanka3DMap.jsx     # Interactive Three.js 3D Sri Lanka tourist map
+    │   ├── CustomCursor.jsx      # Desktop-only luxury context-aware cursor
     │   ├── ThemeProvider.jsx     # Light/Dark mode context & localStorage persistence
     │   ├── ScrollToTop.jsx       # Route-change & refresh scroll reset
+    │   ├── Reveal.jsx            # IntersectionObserver scroll fade-up animation
     │   ├── Navbar.jsx
     │   ├── Footer.jsx
     │   ├── AboutUsSection.jsx
@@ -144,7 +167,7 @@ Travel-Website/
 
 3. **Configure environment variables (optional)**
 
-   Copy `.env.local.example` to `.env.local` and add your [Web3Forms](https://web3forms.com/) access key for the Contact Us form:
+   Copy `.env.local.example` to `.env.local` and set your [Web3Forms](https://web3forms.com/) access key for the Contact Us form:
    ```bash
    cp .env.local.example .env.local
    ```
