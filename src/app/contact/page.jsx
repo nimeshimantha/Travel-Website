@@ -38,7 +38,7 @@ export default function ContactPage() {
       <div className="mx-auto max-w-5xl overflow-hidden rounded-[2rem] border border-slate-200/80 bg-white shadow-[0_30px_70px_-24px_rgba(15,23,42,0.18)] dark:border-slate-800 dark:bg-slate-900">
         <div className="grid lg:grid-cols-5">
           {/* Left Concierge Info Panel */}
-          <div className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-sky-950 to-slate-900 p-8 text-white sm:p-12 lg:col-span-2">
+          <div className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-sky-950 to-slate-900 p-6 text-white sm:p-10 lg:col-span-2 lg:p-12">
             <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-sky-400/20 blur-3xl" />
             <div className="pointer-events-none absolute -bottom-16 -left-16 h-56 w-56 rounded-full bg-emerald-400/15 blur-3xl" />
             <div className="relative">
@@ -86,7 +86,7 @@ export default function ContactPage() {
           </div>
 
           {/* Right Form Panel (Exact Web3Forms Logic Preserved) */}
-          <div className="p-8 sm:p-12 lg:col-span-3">
+          <div className="p-6 sm:p-10 lg:col-span-3 lg:p-12">
             <span className="eyebrow">Send a Message</span>
             <h2 className="mt-2.5 text-2xl font-bold text-slate-900 dark:text-white sm:text-3xl">
               Contact us
@@ -136,7 +136,7 @@ export default function ContactPage() {
               </label>
 
               <div className="flex flex-wrap items-center gap-4 pt-1">
-                <button type="submit" className="btn-blue gap-2 px-7 py-3 text-sm cursor-pointer">
+                <button type="submit" className="btn-blue min-h-[44px] w-full gap-2 px-7 py-3 text-sm sm:w-fit cursor-pointer">
                   <FiSend className="h-4 w-4" />
                   Send Inquiry
                 </button>

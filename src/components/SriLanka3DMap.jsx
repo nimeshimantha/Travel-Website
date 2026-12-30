@@ -365,14 +365,14 @@ export default function SriLanka3DMap() {
     // Clean, upright North-up viewing angle positioned squarely in the RIGHT half on desktop
     const isMobile = width < 768
     const getTargetX = (w) => {
-      if (w < 768) return 0
+      if (w < 1024) return 0
       if (w < 1100) return -3.2
       return -4.15
     }
     const desktopTargetX = getTargetX(width)
 
     const camera = new THREE.PerspectiveCamera(34, width / height, 0.1, 220)
-    camera.position.set(desktopTargetX, isMobile ? 21.5 : 19.8, isMobile ? 4.8 : 4.2)
+    camera.position.set(desktopTargetX, isMobile ? 22.8 : 19.8, isMobile ? 4.4 : 4.2)
 
     const controls = new OrbitControls(camera, renderer.domElement)
     controls.enableRotate = true
@@ -862,7 +862,11 @@ export default function SriLanka3DMap() {
   return (
     <div className="absolute inset-0 h-full w-full overflow-hidden">
       {/* Three.js WebGL Mount */}
-      <div ref={containerRef} className="absolute inset-0 h-full w-full cursor-grab active:cursor-grabbing" />
+      <div
+        ref={containerRef}
+        className="absolute inset-0 h-full w-full cursor-grab active:cursor-grabbing"
+        style={{ touchAction: 'pan-y' }}
+      />
 
       {/* Subtle left-side scrim keeping Hero text & CTAs crisp across all 4 times of day */}
       <div
@@ -944,10 +948,10 @@ export default function SriLanka3DMap() {
         })}
       </div>
 
-      {/* Anchored Glassmorphic Destination Preview Card (bottom-right above time toggle) */}
+      {/* Anchored Glassmorphic Destination Preview Card (fits cleanly on narrow mobile screens too) */}
       {activeCard && !detailPlace && (
         <div
-          className="absolute bottom-16 right-5 z-30 w-72 overflow-hidden rounded-2xl border border-white/25 bg-slate-950/82 text-white shadow-2xl backdrop-blur-xl sm:w-80"
+          className="absolute bottom-16 left-3 right-3 z-30 mx-auto max-w-sm overflow-hidden rounded-2xl border border-white/25 bg-slate-950/84 text-white shadow-2xl backdrop-blur-xl sm:left-auto sm:right-5 sm:mx-0 sm:w-80"
           role="dialog"
           aria-label={`${activeCard.place.name} destination preview`}
         >
@@ -1119,8 +1123,8 @@ export default function SriLanka3DMap() {
         </div>
       )}
 
-      {/* Subtle Bottom-Right Controls */}
-      <div className="absolute bottom-5 right-5 z-30 flex flex-wrap items-center justify-end gap-2">
+      {/* Subtle Bottom-Right Controls (wrap neatly on mobile without overflowing) */}
+      <div className="absolute bottom-3 left-3 right-3 z-30 flex flex-wrap items-center justify-end gap-1.5 sm:bottom-5 sm:left-auto sm:right-5 sm:gap-2">
         <button
           type="button"
           onClick={() => setShowAllPlaces((prev) => !prev)}

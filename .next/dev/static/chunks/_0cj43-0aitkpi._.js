@@ -518,7 +518,7 @@ const SriLanka3DMap = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_m
     },
     ssr: false,
     loading: ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "absolute inset-0 h-full w-full bg-gradient-to-br from-sky-900 via-sky-700 to-cyan-800"
+            className: "h-full w-full bg-gradient-to-br from-sky-900 via-sky-700 to-cyan-800"
         }, void 0, false, {
             fileName: "[project]/src/components/Hero.jsx",
             lineNumber: 9,
@@ -526,72 +526,26 @@ const SriLanka3DMap = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_m
         }, ("TURBOPACK compile-time value", void 0))
 });
 _c = SriLanka3DMap;
-function Hero() {
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-        className: "relative min-h-svh w-full overflow-hidden",
+function CtaButtons() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "flex flex-wrap gap-3 sm:gap-4",
         children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SriLanka3DMap, {}, void 0, false, {
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/destinations",
+                className: "btn-blue min-h-[44px] flex-1 px-5 py-2.5 text-center text-sm sm:flex-none sm:px-6 sm:py-3 sm:text-base",
+                children: "See destinations"
+            }, void 0, false, {
                 fileName: "[project]/src/components/Hero.jsx",
                 lineNumber: 16,
                 columnNumber: 7
             }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "pointer-events-none relative z-10 container flex min-h-svh items-center",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "pointer-events-auto max-w-2xl text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                            className: "text-4xl sm:text-5xl md:text-6xl font-serif font-semibold leading-tight",
-                            children: "Where Dreams Take Flight"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/Hero.jsx",
-                            lineNumber: 19,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            className: "mt-4 text-lg sm:text-xl md:text-2xl opacity-95",
-                            children: "Your Home, Your Journey, Your Hospitality Haven"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/Hero.jsx",
-                            lineNumber: 22,
-                            columnNumber: 11
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "mt-8 flex flex-wrap gap-4",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                    href: "/destinations",
-                                    className: "btn-blue",
-                                    children: "See destinations"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Hero.jsx",
-                                    lineNumber: 26,
-                                    columnNumber: 13
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
-                                    href: "/tours",
-                                    className: "btn-secondary",
-                                    children: "View tours"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/Hero.jsx",
-                                    lineNumber: 27,
-                                    columnNumber: 13
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/components/Hero.jsx",
-                            lineNumber: 25,
-                            columnNumber: 11
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/components/Hero.jsx",
-                    lineNumber: 18,
-                    columnNumber: 9
-                }, this)
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                href: "/tours",
+                className: "btn-secondary min-h-[44px] flex-1 px-5 py-2.5 text-center text-sm sm:flex-none sm:px-6 sm:py-3 sm:text-base",
+                children: "View tours"
             }, void 0, false, {
                 fileName: "[project]/src/components/Hero.jsx",
-                lineNumber: 17,
+                lineNumber: 22,
                 columnNumber: 7
             }, this)
         ]
@@ -601,10 +555,105 @@ function Hero() {
         columnNumber: 5
     }, this);
 }
-_c1 = Hero;
-var _c, _c1;
+_c1 = CtaButtons;
+function Hero() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+        className: "relative flex w-full flex-col overflow-hidden bg-gradient-to-br from-sky-900 via-sky-800 to-cyan-900 dark:from-slate-950 dark:via-slate-900 dark:to-sky-950 lg:min-h-[calc(100svh-4rem)] lg:justify-center lg:bg-none",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "relative z-10 pt-8 pb-6 lg:pointer-events-none lg:py-0",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "container",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "pointer-events-auto max-w-xl text-white drop-shadow-[0_2px_14px_rgba(0,0,0,0.42)] lg:max-w-2xl",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                                className: "font-serif text-[clamp(2.2rem,5.5vw,4rem)] font-semibold leading-[1.08] tracking-tight",
+                                children: "Where Dreams Take Flight"
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/Hero.jsx",
+                                lineNumber: 39,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "mt-3 text-base opacity-95 sm:mt-4 sm:text-xl md:text-2xl",
+                                children: "Your Home, Your Journey, Your Hospitality Haven"
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/Hero.jsx",
+                                lineNumber: 42,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "mt-8 hidden lg:block",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(CtaButtons, {}, void 0, false, {
+                                    fileName: "[project]/src/components/Hero.jsx",
+                                    lineNumber: 47,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/src/components/Hero.jsx",
+                                lineNumber: 46,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/components/Hero.jsx",
+                        lineNumber: 38,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Hero.jsx",
+                    lineNumber: 37,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/Hero.jsx",
+                lineNumber: 36,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "relative h-[400px] w-full sm:h-[460px] lg:absolute lg:inset-0 lg:h-full",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SriLanka3DMap, {}, void 0, false, {
+                    fileName: "[project]/src/components/Hero.jsx",
+                    lineNumber: 55,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/Hero.jsx",
+                lineNumber: 54,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "relative z-10 px-4 pt-5 pb-8 lg:hidden",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "container px-0",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(CtaButtons, {}, void 0, false, {
+                        fileName: "[project]/src/components/Hero.jsx",
+                        lineNumber: 61,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/src/components/Hero.jsx",
+                    lineNumber: 60,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/src/components/Hero.jsx",
+                lineNumber: 59,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/components/Hero.jsx",
+        lineNumber: 34,
+        columnNumber: 5
+    }, this);
+}
+_c2 = Hero;
+var _c, _c1, _c2;
 __turbopack_context__.k.register(_c, "SriLanka3DMap");
-__turbopack_context__.k.register(_c1, "Hero");
+__turbopack_context__.k.register(_c1, "CtaButtons");
+__turbopack_context__.k.register(_c2, "Hero");
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
@@ -677,7 +726,36 @@ function IntroSection() {
     _s();
     const [activeIndex, setActiveIndex] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(2) // Start centered on "Authentic Ceylon"
     ;
+    const [spread, setSpread] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(185);
+    const [viewportMode, setViewportMode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('desktop') // 'mobile' | 'tablet' | 'desktop'
+    ;
     const total = journeys.length;
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "IntroSection.useEffect": ()=>{
+            const updateViewport = {
+                "IntroSection.useEffect.updateViewport": ()=>{
+                    const w = window.innerWidth;
+                    if (w < 640) {
+                        setViewportMode('mobile');
+                        setSpread(132);
+                    } else if (w < 1024) {
+                        setViewportMode('tablet');
+                        setSpread(218);
+                    } else {
+                        setViewportMode('desktop');
+                        setSpread(185);
+                    }
+                }
+            }["IntroSection.useEffect.updateViewport"];
+            updateViewport();
+            window.addEventListener('resize', updateViewport, {
+                passive: true
+            });
+            return ({
+                "IntroSection.useEffect": ()=>window.removeEventListener('resize', updateViewport)
+            })["IntroSection.useEffect"];
+        }
+    }["IntroSection.useEffect"], []);
     const handlePrev = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
         "IntroSection.useCallback[handlePrev]": ()=>{
             setActiveIndex({
@@ -723,7 +801,7 @@ function IntroSection() {
                         children: "• The paths are many — you choose."
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 86,
+                        lineNumber: 107,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -731,7 +809,7 @@ function IntroSection() {
                         children: "What’s your journey?"
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 89,
+                        lineNumber: 110,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -739,13 +817,13 @@ function IntroSection() {
                         children: "Your adventure. Your way."
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 92,
+                        lineNumber: 113,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/IntroSection.jsx",
-                lineNumber: 85,
+                lineNumber: 106,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -778,17 +856,17 @@ function IntroSection() {
                                         d: "M15 18l-6-6 6-6"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 122,
+                                        lineNumber: 143,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/IntroSection.jsx",
-                                    lineNumber: 111,
+                                    lineNumber: 132,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 105,
+                                lineNumber: 126,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -797,12 +875,12 @@ function IntroSection() {
                                     const offset = getOffset(idx);
                                     const absOffset = Math.abs(offset);
                                     const isCenter = offset === 0;
-                                    // Smooth symmetric 3D fan layout: center dead-center, neighbors evenly fanned
-                                    const translateX = offset * 185;
+                                    // Responsive 3D fan layout: 1 prominent card on mobile, 3 cleanly spaced on tablet, 5 on desktop
+                                    const translateX = offset * spread;
                                     const translateZ = -absOffset * 90;
-                                    const rotateY = -offset * 16;
-                                    const scale = isCenter ? 1.12 : absOffset === 1 ? 0.88 : 0.72;
-                                    const opacity = isCenter ? 1 : absOffset === 1 ? 0.82 : 0.45;
+                                    const rotateY = -offset * (viewportMode === 'mobile' ? 10 : viewportMode === 'tablet' ? 8 : 16);
+                                    const scale = isCenter ? viewportMode === 'desktop' ? 1.12 : 1.04 : absOffset === 1 ? viewportMode === 'tablet' ? 0.82 : 0.86 : 0.72;
+                                    const opacity = viewportMode === 'mobile' ? isCenter ? 1 : absOffset === 1 ? 0.25 : 0 : viewportMode === 'tablet' ? isCenter ? 1 : absOffset === 1 ? 0.78 : 0 : isCenter ? 1 : absOffset === 1 ? 0.82 : 0.45;
                                     const zIndex = 20 - absOffset * 5;
                                     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         type: "button",
@@ -828,19 +906,19 @@ function IntroSection() {
                                                             className: "h-full w-full aspect-square rounded-full object-cover"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/IntroSection.jsx",
-                                                            lineNumber: 164,
+                                                            lineNumber: 210,
                                                             columnNumber: 23
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                                        lineNumber: 157,
+                                                        lineNumber: 203,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         className: `pointer-events-none absolute -inset-1 rounded-full border-2 ${isCenter ? 'border-sky-500 dark:border-sky-400' : j.ring} border-dashed transition-transform duration-700 ${isCenter ? 'scale-105 rotate-12' : 'opacity-60'}`
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                                        lineNumber: 170,
+                                                        lineNumber: 216,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -849,18 +927,18 @@ function IntroSection() {
                                                             className: "h-2.5 w-2.5 rounded-full bg-current"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/IntroSection.jsx",
-                                                            lineNumber: 182,
+                                                            lineNumber: 228,
                                                             columnNumber: 23
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                                        lineNumber: 177,
+                                                        lineNumber: 223,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                                lineNumber: 156,
+                                                lineNumber: 202,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -871,7 +949,7 @@ function IntroSection() {
                                                         children: j.title
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                                        lineNumber: 187,
+                                                        lineNumber: 233,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -879,7 +957,7 @@ function IntroSection() {
                                                         children: j.subtitle
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                                        lineNumber: 194,
+                                                        lineNumber: 240,
                                                         columnNumber: 21
                                                     }, this),
                                                     isCenter && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -887,25 +965,25 @@ function IntroSection() {
                                                         children: j.tagline
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                                        lineNumber: 202,
+                                                        lineNumber: 248,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                                lineNumber: 186,
+                                                lineNumber: 232,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, j.subtitle, true, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 142,
+                                        lineNumber: 188,
                                         columnNumber: 17
                                     }, this);
                                 })
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 127,
+                                lineNumber: 148,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -927,23 +1005,23 @@ function IntroSection() {
                                         d: "M9 18l6-6-6-6"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 229,
+                                        lineNumber: 275,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/IntroSection.jsx",
-                                    lineNumber: 218,
+                                    lineNumber: 264,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 212,
+                                lineNumber: 258,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 104,
+                        lineNumber: 125,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -955,18 +1033,18 @@ function IntroSection() {
                                 className: `h-2 rounded-full transition-all duration-300 cursor-pointer ${idx === activeIndex ? 'w-7 bg-sky-500 shadow-sm' : 'w-2 bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-500'}`
                             }, j.subtitle, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 237,
+                                lineNumber: 283,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 235,
+                        lineNumber: 281,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/IntroSection.jsx",
-                lineNumber: 96,
+                lineNumber: 117,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -977,7 +1055,7 @@ function IntroSection() {
                         children: "Sri Lanka Travel and Tourism"
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 252,
+                        lineNumber: 298,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -989,7 +1067,7 @@ function IntroSection() {
                                 children: "Sri Lanka Travel and Tourism"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 254,
+                                lineNumber: 300,
                                 columnNumber: 11
                             }, this),
                             ' ',
@@ -997,7 +1075,7 @@ function IntroSection() {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 253,
+                        lineNumber: 299,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1005,7 +1083,7 @@ function IntroSection() {
                         children: "Best Sri Lanka Travel and Tourism Tour Operator"
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 262,
+                        lineNumber: 308,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1013,7 +1091,7 @@ function IntroSection() {
                         children: "SRI LANKA LUXURY HOLIDAY TOURS & ITINERARY PACKAGES"
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 263,
+                        lineNumber: 309,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1023,20 +1101,20 @@ function IntroSection() {
                                 children: "Sri Lanka Travel and Tourism"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 268,
+                                lineNumber: 314,
                                 columnNumber: 11
                             }, this),
                             " is one of the leading romantic destinations in the whole world. The land of serendipity brings spiritual tranquility and a chance to rediscover oneself. The beauty of this tiny island is simply breath-taking."
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 267,
+                        lineNumber: 313,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/IntroSection.jsx",
-                lineNumber: 251,
+                lineNumber: 297,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1050,12 +1128,12 @@ function IntroSection() {
                             className: "image-3d-frame max-w-md w-full rounded-2xl bg-white p-2 dark:bg-slate-900"
                         }, void 0, false, {
                             fileName: "[project]/src/components/IntroSection.jsx",
-                            lineNumber: 277,
+                            lineNumber: 323,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 276,
+                        lineNumber: 322,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1065,7 +1143,7 @@ function IntroSection() {
                                 children: "Known for its enchanting ancient ruins, endless soft-sanded beaches, imposing mountains, colourful festivals, tempting water sports, dense wildlife, diverse ethnic groups and warm hospitality from local residents, Sri Lanka is bound to make you come back again."
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 284,
+                                lineNumber: 330,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1073,7 +1151,7 @@ function IntroSection() {
                                 children: "Sri Lanka Travel and Tourism brings all of this for you right under your fingertips so you can discover the serene island for yourself. — Best time to visit Sri Lanka 2025"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 289,
+                                lineNumber: 335,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1085,7 +1163,7 @@ function IntroSection() {
                                         children: "Find a Hotel"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 295,
+                                        lineNumber: 341,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1094,7 +1172,7 @@ function IntroSection() {
                                         children: "Tour Package"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 296,
+                                        lineNumber: 342,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1103,7 +1181,7 @@ function IntroSection() {
                                         children: "Car & Driver"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 297,
+                                        lineNumber: 343,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1112,35 +1190,35 @@ function IntroSection() {
                                         children: "Get a Quote"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/IntroSection.jsx",
-                                        lineNumber: 298,
+                                        lineNumber: 344,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/IntroSection.jsx",
-                                lineNumber: 294,
+                                lineNumber: 340,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/IntroSection.jsx",
-                        lineNumber: 283,
+                        lineNumber: 329,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/IntroSection.jsx",
-                lineNumber: 275,
+                lineNumber: 321,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/IntroSection.jsx",
-        lineNumber: 83,
+        lineNumber: 104,
         columnNumber: 5
     }, this);
 }
-_s(IntroSection, "6BQ2T2MGbtbmsJoMInLIR/G0uYc=");
+_s(IntroSection, "OGU3NNg2fTO6jNcqd/90v6BbYbc=");
 _c = IntroSection;
 var _c;
 __turbopack_context__.k.register(_c, "IntroSection");

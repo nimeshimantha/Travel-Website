@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useCallback } from 'react'
+import { useState, useCallback, useEffect } from 'react'
 import Link from 'next/link'
 import groupImg from '../assets/Intro/Group.webp'
 import hotelImg from '../assets/Intro/Hotel.jpeg'
@@ -51,7 +51,28 @@ const journeys = [
 
 export default function IntroSection() {
   const [activeIndex, setActiveIndex] = useState(2) // Start centered on "Authentic Ceylon"
+  const [spread, setSpread] = useState(185)
+  const [viewportMode, setViewportMode] = useState('desktop') // 'mobile' | 'tablet' | 'desktop'
   const total = journeys.length
+
+  useEffect(() => {
+    const updateViewport = () => {
+      const w = window.innerWidth
+      if (w < 640) {
+        setViewportMode('mobile')
+        setSpread(132)
+      } else if (w < 1024) {
+        setViewportMode('tablet')
+        setSpread(218)
+      } else {
+        setViewportMode('desktop')
+        setSpread(185)
+      }
+    }
+    updateViewport()
+    window.addEventListener('resize', updateViewport, { passive: true })
+    return () => window.removeEventListener('resize', updateViewport)
+  }, [])
 
   const handlePrev = useCallback(() => {
     setActiveIndex((prev) => (prev - 1 + total) % total)
@@ -130,12 +151,37 @@ export default function IntroSection() {
               const absOffset = Math.abs(offset)
               const isCenter = offset === 0
 
-              // Smooth symmetric 3D fan layout: center dead-center, neighbors evenly fanned
-              const translateX = offset * 185
+              // Responsive 3D fan layout: 1 prominent card on mobile, 3 cleanly spaced on tablet, 5 on desktop
+              const translateX = offset * spread
               const translateZ = -absOffset * 90
-              const rotateY = -offset * 16
-              const scale = isCenter ? 1.12 : absOffset === 1 ? 0.88 : 0.72
-              const opacity = isCenter ? 1 : absOffset === 1 ? 0.82 : 0.45
+              const rotateY = -offset * (viewportMode === 'mobile' ? 10 : viewportMode === 'tablet' ? 8 : 16)
+              const scale = isCenter
+                ? viewportMode === 'desktop'
+                  ? 1.12
+                  : 1.04
+                : absOffset === 1
+                  ? viewportMode === 'tablet'
+                    ? 0.82
+                    : 0.86
+                  : 0.72
+              const opacity =
+                viewportMode === 'mobile'
+                  ? isCenter
+                    ? 1
+                    : absOffset === 1
+                      ? 0.25
+                      : 0
+                  : viewportMode === 'tablet'
+                    ? isCenter
+                      ? 1
+                      : absOffset === 1
+                        ? 0.78
+                        : 0
+                    : isCenter
+                      ? 1
+                      : absOffset === 1
+                        ? 0.82
+                        : 0.45
               const zIndex = 20 - absOffset * 5
 
               return (

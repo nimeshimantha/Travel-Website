@@ -1340,14 +1340,14 @@ function SriLanka3DMap() {
             const isMobile = width < 768;
             const getTargetX = {
                 "SriLanka3DMap.useEffect.getTargetX": (w)=>{
-                    if (w < 768) return 0;
+                    if (w < 1024) return 0;
                     if (w < 1100) return -3.2;
                     return -4.15;
                 }
             }["SriLanka3DMap.useEffect.getTargetX"];
             const desktopTargetX = getTargetX(width);
             const camera = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$three$2f$build$2f$three$2e$core$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PerspectiveCamera"](34, width / height, 0.1, 220);
-            camera.position.set(desktopTargetX, isMobile ? 21.5 : 19.8, isMobile ? 4.8 : 4.2);
+            camera.position.set(desktopTargetX, isMobile ? 22.8 : 19.8, isMobile ? 4.4 : 4.2);
             const controls = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$three$2f$examples$2f$jsm$2f$controls$2f$OrbitControls$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["OrbitControls"](camera, renderer.domElement);
             controls.enableRotate = true;
             controls.enableDamping = true;
@@ -1824,7 +1824,10 @@ function SriLanka3DMap() {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 ref: containerRef,
-                className: "absolute inset-0 h-full w-full cursor-grab active:cursor-grabbing"
+                className: "absolute inset-0 h-full w-full cursor-grab active:cursor-grabbing",
+                style: {
+                    touchAction: 'pan-y'
+                }
             }, void 0, false, {
                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
                 lineNumber: 865,
@@ -1837,7 +1840,7 @@ function SriLanka3DMap() {
                 }
             }, void 0, false, {
                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                lineNumber: 868,
+                lineNumber: 872,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1877,12 +1880,12 @@ function SriLanka3DMap() {
                                     draggable: false
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                    lineNumber: 921,
+                                    lineNumber: 925,
                                     columnNumber: 17
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 909,
+                                lineNumber: 913,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1890,23 +1893,23 @@ function SriLanka3DMap() {
                                 children: place.name
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 929,
+                                lineNumber: 933,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, place.id, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 890,
+                        lineNumber: 894,
                         columnNumber: 13
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                lineNumber: 876,
+                lineNumber: 880,
                 columnNumber: 7
             }, this),
             activeCard && !detailPlace && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute bottom-16 right-5 z-30 w-72 overflow-hidden rounded-2xl border border-white/25 bg-slate-950/82 text-white shadow-2xl backdrop-blur-xl sm:w-80",
+                className: "absolute bottom-16 left-3 right-3 z-30 mx-auto max-w-sm overflow-hidden rounded-2xl border border-white/25 bg-slate-950/84 text-white shadow-2xl backdrop-blur-xl sm:left-auto sm:right-5 sm:mx-0 sm:w-80",
                 role: "dialog",
                 "aria-label": `${activeCard.place.name} destination preview`,
                 children: [
@@ -1919,14 +1922,14 @@ function SriLanka3DMap() {
                                 className: "h-full w-full object-cover"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 955,
+                                lineNumber: 959,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/20 to-transparent"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 960,
+                                lineNumber: 964,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1940,7 +1943,7 @@ function SriLanka3DMap() {
                                         children: activeCard.place.category
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 962,
+                                        lineNumber: 966,
                                         columnNumber: 15
                                     }, this),
                                     activeCard.place.province && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1948,13 +1951,13 @@ function SriLanka3DMap() {
                                         children: activeCard.place.province.replace(' Province', '')
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 969,
+                                        lineNumber: 973,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 961,
+                                lineNumber: 965,
                                 columnNumber: 13
                             }, this),
                             activeCard.locked && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1965,7 +1968,7 @@ function SriLanka3DMap() {
                                 children: "✕"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 975,
+                                lineNumber: 979,
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -1973,13 +1976,13 @@ function SriLanka3DMap() {
                                 children: activeCard.place.name
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 984,
+                                lineNumber: 988,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 954,
+                        lineNumber: 958,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1990,7 +1993,7 @@ function SriLanka3DMap() {
                                 children: activeCard.place.description
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 990,
+                                lineNumber: 994,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2004,13 +2007,13 @@ function SriLanka3DMap() {
                                                 children: activeCard.place.bestTime
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 995,
+                                                lineNumber: 999,
                                                 columnNumber: 28
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 994,
+                                        lineNumber: 998,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2023,13 +2026,13 @@ function SriLanka3DMap() {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 997,
+                                        lineNumber: 1001,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 993,
+                                lineNumber: 997,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2050,13 +2053,13 @@ function SriLanka3DMap() {
                                                 children: "→"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1011,
+                                                lineNumber: 1015,
                                                 columnNumber: 25
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1002,
+                                        lineNumber: 1006,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2065,25 +2068,25 @@ function SriLanka3DMap() {
                                         children: "All Places"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1013,
+                                        lineNumber: 1017,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1001,
+                                lineNumber: 1005,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 989,
+                        lineNumber: 993,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                lineNumber: 949,
+                lineNumber: 953,
                 columnNumber: 9
             }, this),
             detailPlace && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2101,14 +2104,14 @@ function SriLanka3DMap() {
                                 className: "h-full w-full object-cover"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1033,
+                                lineNumber: 1037,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/25 to-transparent"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1038,
+                                lineNumber: 1042,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2119,7 +2122,7 @@ function SriLanka3DMap() {
                                 children: "✕"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1039,
+                                lineNumber: 1043,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2136,7 +2139,7 @@ function SriLanka3DMap() {
                                                 children: detailPlace.category
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1049,
+                                                lineNumber: 1053,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2144,13 +2147,13 @@ function SriLanka3DMap() {
                                                 children: detailPlace.province
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1055,
+                                                lineNumber: 1059,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1048,
+                                        lineNumber: 1052,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -2158,19 +2161,19 @@ function SriLanka3DMap() {
                                         children: detailPlace.name
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1059,
+                                        lineNumber: 1063,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1047,
+                                lineNumber: 1051,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 1032,
+                        lineNumber: 1036,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2181,7 +2184,7 @@ function SriLanka3DMap() {
                                 children: detailPlace.description
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1066,
+                                lineNumber: 1070,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2194,36 +2197,12 @@ function SriLanka3DMap() {
                                                 children: "Best Time"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1070,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "mt-0.5 font-semibold text-white",
-                                                children: detailPlace.bestTime
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1071,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1069,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "text-[10px] uppercase tracking-wider text-slate-400",
-                                                children: "Region"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/SriLanka3DMap.jsx",
                                                 lineNumber: 1074,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "mt-0.5 font-semibold text-white",
-                                                children: detailPlace.region
+                                                children: detailPlace.bestTime
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
                                                 lineNumber: 1075,
@@ -2236,6 +2215,30 @@ function SriLanka3DMap() {
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "text-[10px] uppercase tracking-wider text-slate-400",
+                                                children: "Region"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/SriLanka3DMap.jsx",
+                                                lineNumber: 1078,
+                                                columnNumber: 17
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "mt-0.5 font-semibold text-white",
+                                                children: detailPlace.region
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/SriLanka3DMap.jsx",
+                                                lineNumber: 1079,
+                                                columnNumber: 17
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/SriLanka3DMap.jsx",
+                                        lineNumber: 1077,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         className: "col-span-2 border-t border-white/10 pt-2",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2243,7 +2246,7 @@ function SriLanka3DMap() {
                                                 children: "Coordinates"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1078,
+                                                lineNumber: 1082,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2256,19 +2259,19 @@ function SriLanka3DMap() {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1079,
+                                                lineNumber: 1083,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1077,
+                                        lineNumber: 1081,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1068,
+                                lineNumber: 1072,
                                 columnNumber: 13
                             }, this),
                             detailPlace.highlights?.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2279,7 +2282,7 @@ function SriLanka3DMap() {
                                         children: "Top Highlights"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1087,
+                                        lineNumber: 1091,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2289,24 +2292,24 @@ function SriLanka3DMap() {
                                                 children: h
                                             }, h, false, {
                                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                                lineNumber: 1092,
+                                                lineNumber: 1096,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                        lineNumber: 1090,
+                                        lineNumber: 1094,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1086,
+                                lineNumber: 1090,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 1065,
+                        lineNumber: 1069,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2318,7 +2321,7 @@ function SriLanka3DMap() {
                                 children: "Explore Destinations →"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1105,
+                                lineNumber: 1109,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2328,23 +2331,23 @@ function SriLanka3DMap() {
                                 children: "Close"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1111,
+                                lineNumber: 1115,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 1104,
+                        lineNumber: 1108,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                lineNumber: 1026,
+                lineNumber: 1030,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute bottom-5 right-5 z-30 flex flex-wrap items-center justify-end gap-2",
+                className: "absolute bottom-3 left-3 right-3 z-30 flex flex-wrap items-center justify-end gap-1.5 sm:bottom-5 sm:left-auto sm:right-5 sm:gap-2",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                         type: "button",
@@ -2355,12 +2358,12 @@ function SriLanka3DMap() {
                             children: showAllPlaces ? `Showing All ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$sriLankaPlaces$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SRI_LANKA_PLACES"].length}` : '15 Highlights'
                         }, void 0, false, {
                             fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                            lineNumber: 1130,
+                            lineNumber: 1134,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 1124,
+                        lineNumber: 1128,
                         columnNumber: 9
                     }, this),
                     previewOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2373,7 +2376,7 @@ function SriLanka3DMap() {
                                 children: "Live"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1135,
+                                lineNumber: 1139,
                                 columnNumber: 13
                             }, this),
                             Object.values(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$sriLankaPlaces$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TIME_THEMES"]).map((theme)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2383,13 +2386,13 @@ function SriLanka3DMap() {
                                     children: theme.shortLabel
                                 }, theme.id, false, {
                                     fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                    lineNumber: 1145,
+                                    lineNumber: 1149,
                                     columnNumber: 15
                                 }, this))
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 1134,
+                        lineNumber: 1138,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2402,7 +2405,7 @@ function SriLanka3DMap() {
                                 className: `h-2 w-2 rounded-full ${manualThemeId ? 'bg-amber-300' : 'animate-pulse bg-emerald-400'}`
                             }, void 0, false, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1165,
+                                lineNumber: 1169,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2413,19 +2416,19 @@ function SriLanka3DMap() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                                lineNumber: 1170,
+                                lineNumber: 1174,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                        lineNumber: 1159,
+                        lineNumber: 1163,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/SriLanka3DMap.jsx",
-                lineNumber: 1123,
+                lineNumber: 1127,
                 columnNumber: 7
             }, this)
         ]

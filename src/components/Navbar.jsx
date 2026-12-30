@@ -39,21 +39,22 @@ export default function Navbar() {
           </div>
         </Link>
 
-        {/* Mobile Controls */}
-        <div className="flex items-center gap-2 md:hidden">
+        {/* Mobile & Tablet Controls (< lg) */}
+        <div className="flex items-center gap-2 lg:hidden">
           <button
             type="button"
             onClick={toggleTheme}
             aria-label="Toggle dark mode"
             title={isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-slate-200/90 bg-white/85 text-slate-700 shadow-sm transition hover:border-sky-400 hover:text-sky-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 dark:border-slate-700 dark:bg-slate-800/90 dark:text-amber-300 dark:hover:border-sky-400 cursor-pointer"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200/90 bg-white/85 text-slate-700 shadow-sm transition hover:border-sky-400 hover:text-sky-600 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 dark:border-slate-700 dark:bg-slate-800/90 dark:text-amber-300 dark:hover:border-sky-400 cursor-pointer"
           >
             {isDark ? <FiSun className="h-4 w-4" /> : <FiMoon className="h-4 w-4" />}
           </button>
           <button
             type="button"
-            className="inline-flex items-center justify-center rounded-full p-2 hover:bg-slate-900/5 dark:hover:bg-white/10 transition"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full hover:bg-slate-900/5 dark:hover:bg-white/10 transition"
             aria-label="Toggle menu"
+            aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.6} stroke="currentColor" className="h-6 w-6">
@@ -62,8 +63,8 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Desktop Nav + Dark Mode Toggle right next to CONTACT US */}
-        <ul className="hidden md:flex items-center gap-1.5 text-[12px] font-semibold tracking-[0.08em]">
+        {/* Desktop Nav + Dark Mode Toggle right next to CONTACT US (lg+) */}
+        <ul className="hidden lg:flex items-center gap-1.5 text-[12px] font-semibold tracking-[0.08em]">
           {navItems.map((item) => {
             const isActive = item.to === '/' ? pathname === '/' : pathname?.startsWith(item.to)
             return (
@@ -97,7 +98,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div className="md:hidden border-t border-slate-200/70 bg-white/95 backdrop-blur-xl shadow-xl dark:border-slate-800 dark:bg-slate-950/95">
+        <div className="lg:hidden border-t border-slate-200/70 bg-white/95 backdrop-blur-xl shadow-xl dark:border-slate-800 dark:bg-slate-950/95">
           <ul className="container py-4 space-y-1.5">
             {navItems.map((item) => {
               const isActive = item.to === '/' ? pathname === '/' : pathname?.startsWith(item.to)
@@ -105,7 +106,7 @@ export default function Navbar() {
                 <li key={item.to}>
                   <Link
                     href={item.to}
-                    className={`block rounded-xl px-4 py-2.5 text-sm font-semibold tracking-wide transition ${
+                    className={`flex min-h-[44px] items-center rounded-xl px-4 py-2.5 text-sm font-semibold tracking-wide transition ${
                       isActive
                         ? 'bg-sky-50 text-sky-700 dark:bg-sky-500/15 dark:text-sky-300'
                         : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-slate-800/80'

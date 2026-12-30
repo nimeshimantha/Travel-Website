@@ -26,7 +26,7 @@ export default function Footer() {
     <footer className="mt-24">
       {/* Floating Modern Glass / Gradient CTA Card */}
       <div className="container relative z-10 -mb-14">
-        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-sky-600 via-sky-500 to-cyan-500 px-8 py-10 text-white shadow-[0_28px_60px_-20px_rgba(2,132,199,0.55)] md:px-14 md:py-12">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-sky-600 via-sky-500 to-cyan-500 px-6 py-8 text-white shadow-[0_28px_60px_-20px_rgba(2,132,199,0.55)] sm:px-8 sm:py-10 md:px-14 md:py-12">
           <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full bg-white/15 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 left-12 h-64 w-64 rounded-full bg-emerald-300/20 blur-3xl" />
           <div className="relative flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
@@ -34,7 +34,7 @@ export default function Footer() {
               <span className="inline-flex items-center rounded-full border border-white/30 bg-white/15 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] backdrop-blur-sm">
                 Bespoke Island Concierge
               </span>
-              <h3 className="mt-3 text-2xl font-bold tracking-tight md:text-4xl">
+              <h3 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl">
                 Plan Your <span className="font-serif italic font-normal">Sri Lanka Holiday</span> With Us
               </h3>
               <p className="mt-2 text-sm text-sky-50/90 md:text-base">
@@ -43,7 +43,7 @@ export default function Footer() {
             </div>
             <Link
               href="/tourpackages"
-              className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-sky-700 shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-slate-50"
+              className="group inline-flex min-h-[44px] w-full shrink-0 items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-sky-700 shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:bg-slate-50 sm:w-auto"
             >
               Find Tour Packages
               <FiArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />

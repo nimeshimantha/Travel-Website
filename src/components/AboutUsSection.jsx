@@ -21,7 +21,7 @@ export default function AboutUsSection() {
                 <p className="mt-8 text-xs font-semibold uppercase tracking-[0.22em] text-sky-700 dark:text-sky-300">
                   Wanderlust Reader Travel Awards
                 </p>
-                <p className="mt-3 font-serif text-5xl font-semibold leading-[1.04] tracking-tight text-slate-900 sm:text-6xl dark:text-white">
+                <p className="mt-3 font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-slate-900 sm:text-5xl md:text-6xl dark:text-white">
                   Love Sri Lanka
                 </p>
                 <div className="mt-8 grid grid-cols-2 gap-4 border-t border-slate-200/90 pt-6 dark:border-white/15">
