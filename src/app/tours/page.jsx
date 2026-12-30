@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import { FiArrowRight } from 'react-icons/fi'
+import Reveal from '../../components/Reveal'
 import heroImg from '../../assets/ourland/sigirya.jpg'
 
 const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
@@ -9,68 +11,79 @@ export const metadata = {
 
 export default function ToursPage() {
   return (
-    <main className="container py-10 md:py-16">
-      <section className="container py-16">
-        <p className="text-center text-sm font-medium text-pink-600">• Go where your passion takes you</p>
-        <h1 className="mt-2 text-center text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100">Find your journey</h1>
-        <p className="text-center text-2xl font-serif text-slate-700 dark:text-slate-300">Adventure Meets Luxury in Every Destination</p>
-        <p className="mx-auto mt-8 max-w-5xl text-center text-lg leading-8 text-slate-700 dark:text-slate-300">
-          Exotic locations, wild adventures, romantic escapes, or off the beaten track: which path will you choose to explore our paradise isle?
-          We offer you many to pick from. And, as there is much to see and do in Sri Lanka, tours to suit your specific interests and duration of stay can be tailor-made too.
+    <main className="container py-12 md:py-20">
+      <Reveal className="mx-auto max-w-3xl text-center">
+        <span className="eyebrow justify-center">Go where your passion takes you</span>
+        <h1 className="section-title mt-3 text-slate-900 dark:text-white">
+          Find your <span className="font-serif italic font-normal text-sky-700 dark:text-sky-400">journey</span>
+        </h1>
+        <p className="mt-2 font-serif text-xl text-slate-600 dark:text-slate-300 md:text-2xl">
+          Adventure Meets Luxury in Every Destination
         </p>
-      </section>
+        <p className="mt-6 text-base leading-relaxed text-slate-600 dark:text-slate-300 md:text-lg">
+          Exotic locations, wild adventures, romantic escapes, or off the beaten track: every tour is
+          thoughtfully tailored to your interests, pace, and stay duration.
+        </p>
+      </Reveal>
 
-      <section className="perspective-stage grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+      <Reveal className="perspective-stage mt-16 grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
         <div className="order-2 lg:order-1">
           <img
             src={imgSrc(heroImg)}
             alt="Sigiriya rock with misty forest"
-            className="image-3d-frame w-full max-w-2xl mx-auto rounded-3xl object-cover"
+            className="image-3d-frame mx-auto w-full max-w-2xl rounded-[2rem] object-cover"
           />
         </div>
 
         <div className="order-1 lg:order-2">
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tight leading-tight text-slate-900 dark:text-slate-100">
+          <span className="eyebrow">Tailor-Made Craftsmanship</span>
+          <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-slate-900 dark:text-white md:text-5xl">
             Magical Memories,
             <br />
-            Bespoke experiences
+            <span className="font-serif italic font-normal text-sky-700 dark:text-sky-400">
+              Bespoke experiences
+            </span>
           </h2>
 
-          <div className="mt-4 space-y-4 text-slate-600 dark:text-slate-300 text-base leading-7">
+          <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">
             <p>
-              Set out on a journey where every moment is crafted with care. Our team
-              believes travel should do more than tick sights off a list—it should
-              leave stories you’ll tell long after you return. With an eye for
-              detail, we design one-of-a-kind itineraries that reveal Sri Lanka’s
-              vibrant culture, breathtaking landscapes, and hidden corners.
+              Set out on a journey where every moment is crafted with care. We believe travel should
+              do more than tick sights off a list — it should leave stories you tell long after you
+              return.
             </p>
             <p>
-              By understanding your interests and pace, we create trips that feel
-              personal and effortless—from golden beaches and ancient temples to
-              rainforests and bustling markets. Bring your wanderlust; we’ll handle
-              the rest and shape an experience that’s made just for you.
+              From golden beaches and ancient temples to rainforests and bustling markets, bring your
+              wanderlust and we will shape an effortless itinerary made just for you.
             </p>
           </div>
 
-          <div className="mt-7">
-            <Link href="/plantrip" className="btn-red rounded-full px-6 py-3 text-sm md:text-base">
-              PLAN YOUR TRIP TO SRI LANKA
-              <span className="ml-2" aria-hidden="true">→</span>
+          <div className="mt-8">
+            <Link href="/plantrip" className="btn-red group gap-2 px-7 py-3.5 text-sm">
+              Plan Your Trip to Sri Lanka
+              <FiArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
             </Link>
           </div>
         </div>
-      </section>
+      </Reveal>
 
-      <div className="perspective-stage mt-14 md:mt-20 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+      {/* Modern Stat Highlight Cards */}
+      <div className="perspective-stage mt-20 grid grid-cols-1 gap-6 text-center sm:grid-cols-3">
         {[
-          { value: '65,610 km²', label: 'Area' },
-          { value: '09', label: 'Provinces' },
-          { value: '1000+', label: 'Places to visit' },
-        ].map((stat) => (
-          <div key={stat.label} className="card-3d rounded-2xl p-6">
-            <div className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-slate-100">{stat.value}</div>
-            <div className="mt-1.5 text-sm md:text-base text-slate-500 dark:text-slate-400 font-medium">{stat.label}</div>
-          </div>
+          { value: '65,610 km²', label: 'Island Area', desc: 'Compact diversity in every direction' },
+          { value: '09', label: 'Provinces', desc: 'Culture, coast & highlands united' },
+          { value: '1000+', label: 'Places to Visit', desc: 'Timeless wonders & hidden corners' },
+        ].map((stat, idx) => (
+          <Reveal key={stat.label} delay={idx * 70}>
+            <div className="card-3d rounded-3xl bg-gradient-to-br from-white to-sky-50/50 p-8 dark:from-slate-900 dark:to-sky-950/30">
+              <div className="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                {stat.value}
+              </div>
+              <div className="mt-2 text-xs font-bold uppercase tracking-[0.18em] text-sky-600 dark:text-sky-400">
+                {stat.label}
+              </div>
+              <p className="mt-2 text-xs text-slate-500 dark:text-slate-400">{stat.desc}</p>
+            </div>
+          </Reveal>
         ))}
       </div>
     </main>

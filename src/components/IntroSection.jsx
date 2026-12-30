@@ -30,7 +30,7 @@ const journeys = [
     title: 'Authentic',
     subtitle: 'Ceylon',
     img: authenticImg,
-    ring: 'border-pink-500',
+    ring: 'border-sky-500 dark:border-sky-400',
     tagline: 'Culture, temples & timeless traditions',
   },
   {
@@ -83,7 +83,9 @@ export default function IntroSection() {
     <section className="container py-16">
       {/* Journeys header */}
       <div className="mb-6 md:mb-8 text-center">
-        <p className="text-sm font-medium text-pink-600">• The paths are many — you choose.</p>
+        <p className="text-sm font-semibold uppercase tracking-[0.18em] text-sky-600 dark:text-sky-400">
+          • The paths are many — you choose.
+        </p>
         <h2 className="mt-2 text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100">
           What’s your journey?
         </h2>
@@ -166,7 +168,9 @@ export default function IntroSection() {
                       />
                     </div>
                     <span
-                      className={`pointer-events-none absolute -inset-1 rounded-full border-2 ${j.ring} border-dashed transition-transform duration-700 ${
+                      className={`pointer-events-none absolute -inset-1 rounded-full border-2 ${
+                        isCenter ? 'border-sky-500 dark:border-sky-400' : j.ring
+                      } border-dashed transition-transform duration-700 ${
                         isCenter ? 'scale-105 rotate-12' : 'opacity-60'
                       }`}
                     />

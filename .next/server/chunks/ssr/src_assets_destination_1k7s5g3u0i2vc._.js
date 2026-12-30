@@ -1,3 +1,0 @@
-module.exports=[2342,a=>{a.v("/_next/static/media/Anuradhapura.1hwb9jf-qp-0v.jpg"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))},3761,a=>{a.v("/_next/static/media/Bentota.3t3s1whlkxec8.webp"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))},38294,a=>{a.v("/_next/static/media/Dambulla.2g-n07t3el27l.jpg"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))},93559,a=>{a.v("/_next/static/media/Habarana.1k56djha21qcn.jpg"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))}];
-
-//# sourceMappingURL=src_assets_destination_1k7s5g3u0i2vc._.js.map

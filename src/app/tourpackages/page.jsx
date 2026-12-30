@@ -1,3 +1,6 @@
+import Link from 'next/link'
+import { FiArrowRight, FiClock } from 'react-icons/fi'
+import Reveal from '../../components/Reveal'
 import classicImg from '../../assets/destination/Dambulla.jpg'
 import heritageImg from '../../assets/destination/Anuradhapura.jpg'
 import safariImg from '../../assets/destination/Habarana.jpg'
@@ -10,50 +13,66 @@ export const metadata = {
 }
 
 const packages = [
-  { title: 'Classic Mini Tour', description: 'Perfect for a quick escape - Colombo, Kandy, Dambulla, Sigiriya & Anuradhapura.', image: classicImg },
-  { title: 'Best of Sri Lanka', description: 'A week of heritage, wildlife, tea country, and cultural highlights discovery journey.', image: heritageImg },
-  { title: 'Scenic Sri Lanka', description: 'From Sigiriya rock fortress to Yala National Park and breathtaking hill country.', image: safariImg },
-  { title: 'Ultimate Sri Lanka', description: 'The complete island adventure - temples, safaris, beaches, and more.', image: beachImg },
+  { title: 'Classic Mini Tour', duration: '5 Days', description: 'Perfect for a quick escape — Colombo, Kandy, Dambulla, Sigiriya & Anuradhapura.', image: classicImg },
+  { title: 'Best of Sri Lanka', duration: '7 Days', description: 'A week of heritage, wildlife, tea country, and cultural highlights discovery.', image: heritageImg },
+  { title: 'Scenic Sri Lanka', duration: '10 Days', description: 'From Sigiriya rock fortress to Yala National Park and breathtaking hill country.', image: safariImg },
+  { title: 'Ultimate Sri Lanka', duration: '14 Days', description: 'The complete island adventure — temples, safaris, beaches, and boutique stays.', image: beachImg },
 ]
 
 export default function TourPackagesPage() {
   return (
-    <main className="container py-10 md:py-16">
-      <section className="py-8 md:py-12">
-        <p className="text-sm font-medium text-sky-600 dark:text-sky-400">Top Destination</p>
-        <h1 className="mt-2 text-3xl sm:text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100">
-          Featured Tour Packages
+    <main className="container py-14 md:py-20">
+      <Reveal className="text-center">
+        <span className="eyebrow justify-center">Handcrafted Collections</span>
+        <h1 className="section-title mt-3 text-slate-900 dark:text-white">
+          Featured <span className="font-serif italic font-normal text-sky-700 dark:text-sky-400">Tour Packages</span>
         </h1>
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-600 dark:text-slate-300">
+          Every itinerary includes private chauffeur guidance, curated stays, and full customization
+          around your dates.
+        </p>
+      </Reveal>
 
-        <div className="perspective-stage mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {packages.map((item) => (
-            <article key={item.title} className="card-3d group flex flex-col rounded-2xl bg-sky-50/70 dark:bg-slate-900 overflow-hidden">
-              <div className="aspect-[4/3] overflow-hidden">
+      <div className="perspective-stage mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {packages.map((item, idx) => (
+          <Reveal key={item.title} delay={idx * 65} className="h-full">
+            <article className="card-3d group flex h-full flex-col overflow-hidden rounded-3xl">
+              <div className="relative aspect-[4/3] overflow-hidden">
                 <img
                   src={imgSrc(item.image)}
                   alt={item.title}
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
+                <span className="absolute left-3.5 top-3.5 inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1 text-[11px] font-semibold text-slate-900 shadow-sm backdrop-blur-md">
+                  <FiClock className="h-3 w-3 text-sky-600" />
+                  {item.duration}
+                </span>
               </div>
               <div className="flex flex-1 flex-col p-6 text-center">
-                <h3 className="text-lg font-semibold text-slate-900 dark:text-slate-100">{item.title}</h3>
-                <p className="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-6">{item.description}</p>
-                <button type="button" className="mt-auto pt-5">
-                  <span className="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-5 py-2 text-sm font-medium text-slate-800 shadow-sm transition hover:bg-sky-600 hover:border-sky-600 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-sky-600">
+                <h3 className="text-lg font-bold text-slate-900 dark:text-white">{item.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  {item.description}
+                </p>
+                <div className="mt-auto pt-6">
+                  <Link
+                    href="/contact"
+                    className="inline-flex w-full items-center justify-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-5 py-2.5 text-sm font-semibold text-slate-900 transition-all duration-200 hover:border-sky-500 hover:bg-sky-600 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-sky-600"
+                  >
                     Book Now
-                  </span>
-                </button>
+                    <FiArrowRight className="h-4 w-4" />
+                  </Link>
+                </div>
               </div>
             </article>
-          ))}
-        </div>
+          </Reveal>
+        ))}
+      </div>
 
-        <div className="mt-12 flex justify-center">
-          <button type="button" className="btn-blue rounded-full px-7 py-2.5 text-sm font-semibold">
-            View All
-          </button>
-        </div>
-      </section>
+      <div className="mt-14 flex justify-center">
+        <Link href="/destinations" className="btn-blue gap-2 px-8 py-3 text-sm">
+          Explore All 45 Destinations <FiArrowRight className="h-4 w-4" />
+        </Link>
+      </div>
     </main>
   )
 }

@@ -1,37 +1,49 @@
-export default function WhyTravelSection() {
-  const items = [
-    {
-      badge: '01',
-      title: 'Professional Staff and Driver Guides',
-      text: 'Our travel agents and drivers are friendly and professional. You will get the best ideas and tour plans get the best experience in Sri Lanka.',
-    },
-    {
-      badge: '02',
-      title: 'Custom Made Private Tours',
-      text: 'We do our best to get your tour ideas and make the best private tour itinerary to full fill your idea. 100% custom tour plans give you the best experience.',
-    },
-    {
-      badge: '03',
-      title: '24/7 Online Service',
-      text: 'Our friendly Tour operator staff ready to help you anytime of the day. We have really good online chat service, It makes so easy to you to plan whole tour without even a single call :).',
-    },
-  ]
+import { FiCompass, FiUsers, FiMessageCircle } from 'react-icons/fi'
+import Reveal from './Reveal'
 
+const items = [
+  {
+    icon: FiUsers,
+    title: 'Expert Chauffeur Guides',
+    text: 'Warm, knowledgeable local guides and private drivers dedicated to making every mile effortless and insightful.',
+  },
+  {
+    icon: FiCompass,
+    title: '100% Tailor-Made Tours',
+    text: 'Every private itinerary is shaped around your pace, interests, and preferred sanctuaries across the island.',
+  },
+  {
+    icon: FiMessageCircle,
+    title: '24/7 Concierge Support',
+    text: 'Round-the-clock online assistance from planning your first draft to the moment you depart Sri Lanka.',
+  },
+]
+
+export default function WhyTravelSection() {
   return (
-    <section className="container py-20">
-      <h2 className="text-center text-3xl md:text-4xl font-serif font-semibold text-slate-900 dark:text-slate-100">
-        Why Travel with Sri Lanka Travel and Tourism
-      </h2>
+    <section className="container py-20 md:py-24">
+      <Reveal className="text-center">
+        <span className="eyebrow justify-center">The Difference</span>
+        <h2 className="section-title mx-auto mt-3 max-w-2xl text-slate-900 dark:text-white">
+          Why travel with Sri Lanka Travels
+        </h2>
+      </Reveal>
+
       <div className="perspective-stage mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-3">
-        {items.map((it) => (
-          <div key={it.badge} className="card-3d flex flex-col rounded-2xl p-7">
-            <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 text-sm font-bold text-white shadow-md">
-              {it.badge}
-            </span>
-            <h3 className="mt-5 text-xl font-bold text-slate-900 dark:text-slate-100">{it.title}</h3>
-            <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">{it.text}</p>
-          </div>
-        ))}
+        {items.map((it, idx) => {
+          const Icon = it.icon
+          return (
+            <Reveal key={it.title} delay={idx * 70} className="h-full">
+              <div className="card-3d flex h-full flex-col rounded-3xl p-8">
+                <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-500/12 text-sky-600 dark:bg-sky-400/15 dark:text-sky-400">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <h3 className="mt-6 text-xl font-bold text-slate-900 dark:text-white">{it.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{it.text}</p>
+              </div>
+            </Reveal>
+          )
+        })}
       </div>
     </section>
   )

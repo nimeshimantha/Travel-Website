@@ -1,3 +1,6 @@
+import Link from 'next/link'
+import { FiArrowUpRight } from 'react-icons/fi'
+import Reveal from './Reveal'
 import beachStoryImg from '../assets/travelstories/BeachStory.avif'
 import backpackStoryImg from '../assets/travelstories/Backpackstory.jpg'
 import historyStoryImg from '../assets/travelstories/historyStory.jpg'
@@ -9,85 +12,91 @@ const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 const stories = [
   {
     title: 'Beach Holidays',
-    kicker: 'Discover Sri Lanka’s Golden Coast',
-    desc: 'Go beyond sun, sand and surf! Dive, snorkel, paddle and explore the golden beaches and enticing waters around the island...',
+    kicker: 'Golden Coast',
+    desc: 'Dive, snorkel, paddle, and unwind along palm-fringed shores from Mirissa and Bentota to Trincomalee.',
     img: beachStoryImg,
     featured: true,
   },
   {
     title: 'Back Packing',
-    kicker: 'Rough it out in Ceylon',
+    kicker: 'Island Trail',
     img: backpackStoryImg,
   },
   {
-    title: 'History and Culture',
-    kicker: 'Rich History and Richer Culture',
+    title: 'History & Culture',
+    kicker: 'Ancient Ceylon',
     img: historyStoryImg,
   },
   {
     title: 'Misty Mountains',
-    kicker: 'Rolling hills of tea and jungle',
+    kicker: 'Tea Country',
     img: mountainStoryImg,
   },
   {
-    title: 'Safaris',
-    kicker: 'The wild side of Sri Lanka',
+    title: 'Wild Safaris',
+    kicker: 'National Parks',
     img: safariStoryImg,
   },
 ]
 
-function ArrowLink() {
+function StoryCard({ item, featured = false }) {
   return (
-    <a href="#" className="inline-flex items-center gap-2 text-sm font-semibold text-sky-700 transition hover:text-sky-600 dark:text-sky-400 dark:hover:text-sky-300">
-      <span>Find out more</span>
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M5 12h14" /><path d="M12 5l7 7-7 7" />
-      </svg>
-    </a>
-  )
-}
+    <Link
+      href="/destinations"
+      className={`group relative block overflow-hidden rounded-3xl shadow-[0_24px_48px_-20px_rgba(15,23,42,0.3)] ${
+        featured ? 'h-96 lg:h-full lg:min-h-[520px]' : 'h-60 lg:h-[248px]'
+      }`}
+    >
+      <img
+        src={imgSrc(item.img)}
+        alt={item.title}
+        className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/25 to-transparent" />
 
-function Card({ item, compact }) {
-  return (
-    <article className="card-3d group flex h-full flex-col overflow-hidden rounded-2xl">
-      <div className={`overflow-hidden w-full ${compact ? 'h-44 md:h-48 lg:h-52' : 'h-64 md:h-96 lg:h-[480px]'}`}>
-        <img
-          src={imgSrc(item.img)}
-          alt={item.title}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-        />
-      </div>
-      <div className="flex flex-1 flex-col p-6">
-        <h3 className={`font-extrabold tracking-wide text-slate-900 dark:text-slate-100 ${compact ? 'text-xl line-clamp-1' : 'text-2xl'}`}>
-          {item.title}
-        </h3>
-        {item.kicker && (
-          <p className="mt-1 text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">{item.kicker}</p>
-        )}
-        {!compact && item.desc && (
-          <p className="mt-4 text-slate-700 dark:text-slate-300 leading-7">{item.desc}</p>
-        )}
-        <div className="mt-auto pt-4">
-          <ArrowLink />
+      <span className="absolute left-5 top-5 rounded-full border border-white/25 bg-white/15 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white backdrop-blur-md">
+        {item.kicker}
+      </span>
+
+      <div className="absolute bottom-6 left-6 right-6 text-white">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <h3 className={`font-serif font-semibold leading-tight ${featured ? 'text-3xl md:text-4xl' : 'text-2xl'}`}>
+              {item.title}
+            </h3>
+            {featured && item.desc && (
+              <p className="mt-2.5 max-w-md text-sm leading-relaxed text-slate-200">
+                {item.desc}
+              </p>
+            )}
+          </div>
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/30 bg-white/20 backdrop-blur-md transition-all duration-300 group-hover:bg-white group-hover:text-slate-900">
+            <FiArrowUpRight className="h-4 w-4" />
+          </span>
         </div>
       </div>
-    </article>
+    </Link>
   )
 }
 
 export default function TravelStoriesSection() {
   const [feature, ...rest] = stories
   return (
-    <section className="container py-16">
-      <h2 className="section-title text-slate-900 dark:text-slate-100">Travel Stories</h2>
+    <section className="container py-20 md:py-24">
+      <Reveal>
+        <span className="eyebrow">Editorial Journal</span>
+        <h2 className="section-title mt-3 text-slate-900 dark:text-white">Travel stories</h2>
+      </Reveal>
 
-      <div className="perspective-stage mt-8 grid gap-8 lg:grid-cols-4 items-stretch">
-        <div className="lg:col-span-2">
-          <Card item={feature} compact={false} />
-        </div>
-        <div className="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8 items-stretch">
-          {rest.slice(0, 4).map((item) => (
-            <Card key={item.title} item={item} compact={true} />
+      <div className="mt-10 grid gap-6 lg:grid-cols-4">
+        <Reveal className="lg:col-span-2">
+          <StoryCard item={feature} featured />
+        </Reveal>
+        <div className="grid gap-6 sm:grid-cols-2 lg:col-span-2">
+          {rest.map((item, idx) => (
+            <Reveal key={item.title} delay={idx * 60}>
+              <StoryCard item={item} />
+            </Reveal>
           ))}
         </div>
       </div>

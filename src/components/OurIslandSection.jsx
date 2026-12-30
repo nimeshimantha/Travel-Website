@@ -1,3 +1,6 @@
+import Link from 'next/link'
+import { FiArrowRight } from 'react-icons/fi'
+import Reveal from './Reveal'
 import beachesImg from '../assets/ourland/beaches.jpg'
 import wildlifeImg from '../assets/ourland/wildlife.jpg'
 import adventureImg from '../assets/ourland/adventuresl.jpg'
@@ -5,77 +8,82 @@ import historyImg from '../assets/ourland/history.jpg'
 import sigiriyaImg from '../assets/ourland/sigirya.jpg'
 import foodImg from '../assets/ourland/sl-food.webp'
 import mapImg from '../assets/large-detailed-tourist-map-of-sri-lanka.jpg'
-import Link from 'next/link'
 
 const imgSrc = (img) => (typeof img === 'string' ? img : img?.src || '')
 
 const leftCategories = [
-  { title: 'Popular Beaches', img: beachesImg },
-  { title: 'Wildlife & Nature', img: wildlifeImg },
-  { title: 'Adventure', img: adventureImg },
+  { title: 'Popular Beaches', sub: 'Mirissa, Bentota & East Coast', img: beachesImg },
+  { title: 'Wildlife & Nature', sub: 'Leopards, elephants & cloud forests', img: wildlifeImg },
+  { title: 'Adventure', sub: 'Surfing, rafting & mountain trails', img: adventureImg },
 ]
 
 const rightCategories = [
-  { title: 'History & Culture', img: historyImg },
-  { title: 'Lesser Travelled', img: sigiriyaImg },
-  { title: 'Gastronomy', img: foodImg },
+  { title: 'History & Culture', sub: 'Eight UNESCO World Heritage sites', img: historyImg },
+  { title: 'Lesser Travelled', sub: 'Remote islands & hidden peaks', img: sigiriyaImg },
+  { title: 'Gastronomy', sub: 'Spice trails & coastal cuisine', img: foodImg },
 ]
 
-function Chip({ img, title, align = 'left' }) {
+function Chip({ img, title, sub, align = 'left' }) {
   return (
     <Link
       href="/experiences"
-      className={`card-3d group relative flex items-center gap-5 rounded-[2rem] bg-white/90 p-4 backdrop-blur dark:bg-slate-900/90 ${
-        align === 'right' ? 'flex-row-reverse text-right' : ''
+      className={`card-3d group flex items-center gap-4 rounded-full p-2.5 pr-6 ${
+        align === 'right' ? 'flex-row-reverse pl-6 pr-2.5 text-right' : ''
       }`}
     >
       <span className="relative inline-grid shrink-0 place-items-center">
         <img
           src={imgSrc(img)}
           alt={title}
-          className="h-24 w-24 rounded-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="h-20 w-20 rounded-full object-cover ring-4 ring-sky-500/15 transition-all duration-500 group-hover:scale-105 group-hover:ring-sky-500/40"
         />
-        <span className="absolute -inset-1 rounded-full border-2 border-pink-400 border-dashed" />
       </span>
-      <span className="text-lg md:text-xl font-semibold text-slate-800 dark:text-slate-100">{title}</span>
+      <div className="min-w-0">
+        <div className="text-base font-bold text-slate-900 dark:text-white">{title}</div>
+        <div className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{sub}</div>
+      </div>
     </Link>
   )
 }
 
 export default function OurIslandSection() {
   return (
-    <section className="container py-20">
-      <p className="text-center text-sm font-medium text-pink-600">
-        • Places, people, pleasures – all yours to discover.
-      </p>
-      <h2 className="mt-2 text-center text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100">Our Island</h2>
-      <p className="text-center text-2xl font-serif text-slate-700 dark:text-slate-300">Sri Lanka</p>
-      <p className="mt-4 text-center font-semibold">
-        <Link href="/experiences" className="text-sky-700 dark:text-sky-400 hover:underline">
-          View All Experiences ▸
-        </Link>
-      </p>
-
-      <div className="perspective-stage mt-10 grid gap-8 lg:grid-cols-3 lg:items-center">
-        <div className="space-y-6">
-          {leftCategories.map((c) => (
-            <Chip key={c.title} img={c.img} title={c.title} />
-          ))}
+    <section className="container py-20 md:py-24">
+      <Reveal className="text-center">
+        <span className="eyebrow justify-center">Places • People • Pleasures</span>
+        <h2 className="section-title mt-3 text-slate-900 dark:text-white">
+          Our Island <span className="font-serif italic font-normal text-sky-700 dark:text-sky-400">Sri Lanka</span>
+        </h2>
+        <div className="mt-4">
+          <Link
+            href="/experiences"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-700 transition hover:text-sky-500 dark:text-sky-400"
+          >
+            View All Experiences <FiArrowRight className="h-4 w-4" />
+          </Link>
         </div>
+      </Reveal>
 
-        <div className="flex justify-center">
+      <div className="perspective-stage mt-12 grid gap-8 lg:grid-cols-3 lg:items-center">
+        <Reveal className="space-y-5">
+          {leftCategories.map((c) => (
+            <Chip key={c.title} img={c.img} title={c.title} sub={c.sub} />
+          ))}
+        </Reveal>
+
+        <Reveal delay={100} className="flex justify-center">
           <img
             src={imgSrc(mapImg)}
             alt="Sri Lanka detailed tourist map"
-            className="image-3d-frame max-w-md w-full rounded-2xl bg-white p-2 dark:bg-slate-900"
+            className="image-3d-frame w-full max-w-md rounded-3xl bg-white p-2.5 dark:bg-slate-900"
           />
-        </div>
+        </Reveal>
 
-        <div className="space-y-6">
+        <Reveal delay={150} className="space-y-5">
           {rightCategories.map((c) => (
-            <Chip key={c.title} img={c.img} title={c.title} align="right" />
+            <Chip key={c.title} img={c.img} title={c.title} sub={c.sub} align="right" />
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   )
