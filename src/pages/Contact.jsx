@@ -28,7 +28,7 @@ export default function Contact() {
   };
   return (
     <main className="container py-24">
-      <h1 className="section-title text-center">Contact us</h1>
+      <h1 className="section-title text-center text-slate-900 dark:text-slate-100">Contact us</h1>
       <form onSubmit={onSubmit} className="mt-6 grid max-w-xl gap-4 mx-auto">
         <input className="input" name="name" placeholder="Your name" required />
         <input type="email" name="email" className="input" placeholder="Email" required />
@@ -44,7 +44,7 @@ export default function Contact() {
         </select>
         <textarea className="input min-h-32" name="message" placeholder="Message" required />
         <button type="submit" className="btn-blue w-fit mx-auto">Send</button>
-        {result && <span className="mx-auto text-sm text-slate-600">{result}</span>}
+        {result && <span className="mx-auto text-sm text-slate-600 dark:text-slate-300">{result}</span>}
       </form>
     </main>
   )

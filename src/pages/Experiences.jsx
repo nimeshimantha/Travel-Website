@@ -1,66 +1,59 @@
+import { Link } from 'react-router-dom'
+import anuradhapuraImg from '../assets/destination/Anuradhapura.jpg'
+import arugamBayImg from '../assets/destination/Arugam Bay.jpeg'
+import bentotaImg from '../assets/destination/Bentota.webp'
+import colomboImg from '../assets/destination/Colombo.jpg'
+import dambullaImg from '../assets/destination/Dambulla.jpg'
+import ellaImg from '../assets/destination/Ella.webp'
+import galleImg from '../assets/destination/Galle.webp'
+import habaranaImg from '../assets/destination/Habarana.jpg'
+import hattonImg from '../assets/destination/Hatton.jpg'
+
 const items = [
   {
     title: 'Anuradhapura',
-    img: 'src/assets/destination/Anuradhapura.jpg',
+    img: anuradhapuraImg,
     description: 'Ancient city of sacred stupas, serene lakes, and timeless ruins.',
-    excerpt:
-      'The epicentre of Sinhalese civilization dating back to 4th century BC, Anuradhapura...',
   },
   {
     title: 'Arugam Bay',
-    img: 'src/assets/destination/Arugam Bay.jpeg',
+    img: arugamBayImg,
     description: 'Laid-back surf haven with golden sands and warm turquoise waters.',
-    excerpt:
-      "Unspoilt beaches and magnificent waves: it's the ultimate ‘hangout’ for surfers and...",
   },
   {
     title: 'Bentota',
-    img: 'src/assets/destination/Bentota.webp',
+    img: bentotaImg,
     description: 'Beach escapes, lagoon cruises, and palm-fringed coastlines.',
-    excerpt:
-      'With a mix of beautiful beaches, watersports and buzzing streets that attract...',
   },
   {
     title: 'Colombo',
-    img: 'src/assets/destination/Colombo.jpg',
+    img: colomboImg,
     description: 'Vibrant capital where heritage, food, and city life collide.',
-    excerpt:
-      'A hotspot full of diverse attractions from upscale shopping malls to busy...',
   },
   {
     title: 'Dambulla',
-    img: 'src/assets/destination/Dambulla.jpg',
+    img: dambullaImg,
     description: 'Golden cave temples and panoramic views over the plains.',
-    excerpt:
-      'One of the main tourist attractions in Dambulla is the sacred cave...',
   },
   {
     title: 'Ella',
-    img: 'src/assets/destination/Ella.webp',
+    img: ellaImg,
     description: 'Misty hills, tea trails, and iconic train journeys.',
-    excerpt:
-      'Majestic waterfalls, hidden caves, breathtaking vistas across the mountains: Ella is a...',
   },
   {
     title: 'Galle',
-    img: 'src/assets/destination/Galle.webp',
+    img: galleImg,
     description: 'Historic fort city with cobblestone streets and ocean views.',
-    excerpt:
-      'In this Southern capital natural and cultural diversity thrives, and history lives...',
   },
   {
     title: 'Habarana',
-    img: 'src/assets/destination/Habarana.jpg',
+    img: habaranaImg,
     description: 'Safari gateway with forests, lakes, and wildlife encounters.',
-    excerpt:
-      'Strategically placed on the primary route to the North and East of...',
   },
   {
     title: 'Hatton',
-    img: 'src/assets/destination/Hatton.jpg',
+    img: hattonImg,
     description: 'Tea country charm and highland hikes to breathtaking peaks.',
-    excerpt:
-      'The legacy of colonial plantations, traditions and lifestyles live on here, in...',
   },
 ]
 
@@ -70,13 +63,17 @@ function Dot() {
 
 function Card({ item }) {
   return (
-    <article className="overflow-hidden rounded bg-white shadow-[0_6px_24px_rgba(0,0,0,.06)]">
+    <article className="card-3d group overflow-hidden rounded-2xl">
       <div className="aspect-[16/10] w-full overflow-hidden">
-        <img src={item.img} alt={item.title} className="h-full w-full object-cover" />
+        <img
+          src={item.img}
+          alt={item.title}
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+        />
       </div>
-      <div className="p-4">
-        <h3 className="text-lg font-semibold text-gray-900">{item.title}</h3>
-        <p className="mt-2 text-sm text-gray-600">{item.description}</p>
+      <div className="p-5">
+        <h3 className="text-lg font-semibold text-slate-900 dark:text-slate-100">{item.title}</h3>
+        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">{item.description}</p>
       </div>
     </article>
   )
@@ -85,13 +82,13 @@ function Card({ item }) {
 export default function Experiences() {
   return (
     <section className="container py-16">
-      <p className="text-center text-sm text-pink-600">
+      <p className="text-center text-sm font-medium text-pink-600">
         <Dot /> Things to do in Sri Lanka
       </p>
-      <h1 className="mt-2 text-center text-4xl md:text-5xl font-serif font-semibold">Experiences</h1>
-      <p className="text-center text-2xl font-serif">Journey Beyond Boundaries</p>
+      <h1 className="mt-2 text-center text-4xl md:text-5xl font-serif font-semibold text-slate-900 dark:text-slate-100">Experiences</h1>
+      <p className="text-center text-2xl font-serif text-slate-700 dark:text-slate-300">Journey Beyond Boundaries</p>
 
-      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="perspective-stage mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => (
           <Card key={item.title} item={item} />
         ))}
@@ -101,48 +98,46 @@ export default function Experiences() {
         <div className="flex items-center gap-3">
           <button
             type="button"
-            className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-400 text-white shadow-sm"
+            className="flex h-12 w-12 items-center justify-center rounded-full bg-sky-500 text-white shadow-md"
             aria-current="page"
           >
             1
           </button>
           <button
             type="button"
-            className="flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 text-gray-900"
+            className="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 shadow-sm transition hover:border-sky-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400"
           >
             2
           </button>
           <button
             type="button"
-            className="flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 text-gray-900"
+            className="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 shadow-sm transition hover:border-sky-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400"
           >
             3
           </button>
-          <span className="px-2 text-gray-400">...</span>
+          <span className="px-2 text-slate-400">...</span>
           <button
             type="button"
-            className="flex h-12 w-12 items-center justify-center rounded-full border border-gray-300 text-gray-900"
+            className="flex h-12 w-12 items-center justify-center rounded-full border border-slate-300 bg-white text-slate-900 shadow-sm transition hover:border-sky-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-sky-400"
           >
             10
           </button>
           <button
             type="button"
-            className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-400 text-white"
+            className="arrow-btn-3d h-12 w-12 bg-sky-500 text-white border-sky-400"
             aria-label="Next page"
           >
             →
           </button>
         </div>
 
-        <a
-          href="#"
-          className="flex items-center gap-2 text-center text-sm font-semibold uppercase tracking-wide text-blue-400"
+        <Link
+          to="/tourpackages"
+          className="flex items-center gap-2 text-center text-sm font-semibold uppercase tracking-wide text-sky-600 hover:text-sky-500"
         >
           View All Holiday Packages from Sri Lanka <span aria-hidden="true">→</span>
-        </a>
+        </Link>
       </div>
     </section>
   )
 }
-
-
